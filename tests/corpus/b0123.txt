@@ -1,0 +1,6 @@
+Files:
+ libs/math/include/boost/math_fwd.hpp
+Copyright:
+ 2001-2002 Daryle Walker
+ 2001-2002 Hubert Holin
+License: BSL-1.0

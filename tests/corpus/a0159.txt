@@ -1,0 +1,7 @@
+Files: Source/WTF/wtf/ThreadingWin.cpp
+Copyright: 2007-2015, Apple Inc
+           2009, Google Inc
+           1998, John E. Bossom
+           1999-2005, Pthreads-win32 contributors
+           2009, Torch Mobile, Inc
+License: BSD-3-clause or LGPL-2+

@@ -1,0 +1,4 @@
+Files: ext/musicbrainz/gsttrm.c
+Copyright: 2004, Jeremy Simon <jsimon13@yahoo.fr>
+  2006, James Livingston <doclivingston gmail com>
+License: LGPL-2+

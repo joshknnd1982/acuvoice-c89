@@ -1,0 +1,8 @@
+Files:
+ libs/multiprecision/include/boost/multiprecision/detail/uniform_int_distribution.hpp
+Copyright:
+ 2000-2021 Jens Maurer
+ 2015-2021 John Maddock
+ 2021 Matt Borland
+ 2011-2021 Steven Watanabe
+License: BSL-1.0

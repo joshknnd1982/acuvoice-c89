@@ -1,0 +1,12 @@
+Files:
+ libs/asio/include/boost/asio/ip/network_v4.hpp
+ libs/asio/include/boost/asio/ip/network_v6.hpp
+ libs/asio/include/boost/asio/ip/impl/network_v4.hpp
+ libs/asio/include/boost/asio/ip/impl/network_v6.ipp
+ libs/asio/include/boost/asio/ip/impl/network_v4.ipp
+ libs/asio/test/ip/network_v4.cpp
+ libs/asio/test/ip/network_v6.cpp
+Copyright:
+ 2003-2022 Christopher M. Kohlhoff
+ 2014 Oliver Kowalke
+License: BSL-1.0

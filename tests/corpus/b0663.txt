@@ -1,0 +1,8 @@
+Files: curve448-eh-to-x.c curve448.h
+ curve448-mul-g.c curve448-mul.c
+ ecc-curve448.c  ed448-shake256-pubkey.c
+ ed448-shake256-sign.c ed448-shake256-verify.c
+ shake256.c
+Copyright: 2017 Red Hat, Inc.
+ 2017 Daiki Ueno
+License: LGPL-3+ or GPL-2+

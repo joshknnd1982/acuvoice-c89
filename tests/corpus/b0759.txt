@@ -1,0 +1,1 @@
+Marked test programs in src/lib/krb5/krb have the following copyright:

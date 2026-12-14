@@ -1,0 +1,3 @@
+Files: */timeutils.*
+Copyright: 2010 Lennart Poettering
+License: LGPL-2.1+

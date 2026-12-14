@@ -1,0 +1,5 @@
+Files: debian/*
+Copyright: 2007-2009 Jeffrey Ratcliffe <Jeffrey.Ratcliffe@gmail.com>
+           2017-2019 Jeff Breidenbach <jab@debian.org>
+           2017-2022 Alexander Pozdnyakov <almipo@mail.ru>
+License: Apache-2.0

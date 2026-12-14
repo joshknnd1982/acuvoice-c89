@@ -1,0 +1,4 @@
+Files: src/format.c
+Copyright: 2017-2018, the mpv developers
+           2007-2016, Alexis Naveros
+License: LGPL-2.1+ and Zlib

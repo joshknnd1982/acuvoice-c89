@@ -1,0 +1,6 @@
+Files: atk-adaptor/adaptors/cache-adaptor.c
+Copyright: 2008, Novell, Inc.
+  2008, 2009, Codethink Ltd.
+  2001, 2002, Ximian, Inc.
+  2001, 2002, Sun Microsystems Inc.
+License: LGPL-2.1+

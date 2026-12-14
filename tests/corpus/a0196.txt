@@ -1,0 +1,5 @@
+Files:
+ libs/contract/*
+Copyright:
+ Lorenzo Caminiti
+License: BSL-1.0

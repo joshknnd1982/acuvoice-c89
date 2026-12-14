@@ -1,0 +1,7 @@
+Files: pango/pango-break-table.h
+       pango/pango-emoji-table.h
+       tests/GraphemeBreakTest.txt
+       tests/SentenceBreakTest.txt
+       tests/WordBreakTest.txt
+Copyright: 2016-2021 Unicode, Inc.
+License:   Unicode

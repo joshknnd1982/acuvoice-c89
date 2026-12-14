@@ -1,0 +1,5 @@
+Files: po/vi.po
+Copyright: 2010 Free Software Foundation, Inc.
+           2010 Clytie Siddall <clytie@riverland.net.au>
+           2016 Trần Ngọc Quân <vnwildman@gmail.com>
+License: GPL-2+

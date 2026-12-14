@@ -1,0 +1,3 @@
+Files: p11-kit/list-tokens.c
+Copyright: 2023, Red Hat, Inc.
+License: BSD-3-clause

@@ -1,0 +1,11 @@
+Files:
+ libs/regex/performance/Jamfile.v2
+ libs/math/reporting/accuracy/Jamfile.v2
+ libs/math/reporting/performance/Jamfile.v2
+ libs/math/test/Jamfile.v2
+Copyright:
+ 2006-2007 Daryle Walker
+ 2006-2007 Hubert Holin
+ 2006-2007 John Maddock
+ 2006-2010 Paul A. Bristow
+License: BSL-1.0

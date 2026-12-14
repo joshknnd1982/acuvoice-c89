@@ -1,0 +1,3 @@
+Files: po/az.po
+Copyright: Mətin Əmirov
+License: LGPL-2+

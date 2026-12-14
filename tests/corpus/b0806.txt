@@ -1,0 +1,7 @@
+Files:
+ libs/phoenix/test/boost_bind_compatibility/bind_lookup_problem_test.cpp
+Copyright:
+ 2005-2010 Joel de Guzman
+ 2005 Markus Schoepflin
+ 2010 Thomas Heller
+License: BSL-1.0

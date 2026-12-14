@@ -1,0 +1,4 @@
+Files: get_apache_modules_dirs.py
+Copyright:
+ 2017-2018 Tomas Popela
+License: Expat

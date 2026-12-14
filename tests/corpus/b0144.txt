@@ -1,0 +1,9 @@
+Files:
+ libs/math/doc/sf/number_series.qbk
+Copyright:
+ 2013-2014 Christopher Kormanyos
+ 2013-2014 John Maddock
+ 2020 Madhur Chauhan
+ 2013-2014 Nikhar Agrawal
+ 2013-2014 Paul A. Bristow
+License: BSL-1.0

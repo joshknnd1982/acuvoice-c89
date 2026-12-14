@@ -1,0 +1,4 @@
+Files: src/enchant-lsmod.c src/lib.c
+Copyright: 2003-2004, Dom Lachowicz <domlachowicz@yahoo.com>
+           2017, Reuben Thomas <rrt@sc3d.org>
+License: LGPL-2.1+

@@ -1,0 +1,7 @@
+Files:
+ libs/atomic/doc/Jamfile.v2
+ libs/atomic/test/ordering.cpp
+Copyright:
+ 2011 Helge Bahmann
+ 2012 Tim Blechmann
+License: BSL-1.0

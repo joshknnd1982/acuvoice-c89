@@ -1,0 +1,9 @@
+Files:
+ libs/process/include/boost/process/v2/environment.hpp
+ libs/process/include/boost/process/v2/detail/environment_win.hpp
+ libs/process/include/boost/process/v2/detail/environment_posix.hpp
+ libs/process/include/boost/process/v2/detail/impl/environment_win.ipp
+ libs/process/include/boost/process/v2/detail/impl/environment_posix.ipp
+Copyright:
+ 2021 Klemens D. Morgenstern (klemens dot morgenstern at gmx dot net)
+License: BSL-1.0

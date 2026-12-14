@@ -1,0 +1,4 @@
+Files: src/include/libplacebo/shaders/film_grain.h
+       src/shaders/film_grain_av1.c
+Copyright: 2018-2019, Niklas Haas
+License: LGPL-2.1+ or Expat

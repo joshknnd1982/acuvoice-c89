@@ -1,0 +1,6 @@
+Files: gdk/win32/wintab.h
+       gdk/win32/pktdef.h
+Copyright: Copyright (C) 1991-1998 LCS/Telegraphics
+License: other
+ The text and information contained in this file may be freely used,
+ copied, or distributed without compensation or licensing restrictions.

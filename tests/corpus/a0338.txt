@@ -1,0 +1,8 @@
+Files: gst/videoparsers/gsth264parse.c
+ gst/videoparsers/gsth264parse.h
+Copyright: <2010> Collabora ltd
+  <2010> Mark Nauwelaerts <mark.nauwelaerts@collabora.co.uk>
+  <2010> Nokia Corporation
+  <2011> Intel Corporation
+  <2011> Thibault Saunier <thibault.saunier@collabora.com>
+License: LGPL-2+

@@ -1,0 +1,2 @@
+The upstream sources can be found at https://github.com/strace/strace/
+and https://gitlab.com/strace/strace/

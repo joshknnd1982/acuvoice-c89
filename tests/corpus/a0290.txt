@@ -1,0 +1,7 @@
+Files:
+ libs/typeof/include/boost/typeof/vector.hpp
+Copyright:
+ 2005 Arkadiy Vertleyb
+ 2005 Peder Holt
+ 2006 Tobias Schwinger
+License: BSL-1.0

@@ -1,0 +1,9 @@
+Files:
+ libs/config/include/boost/config/compiler/common_edg.hpp
+Copyright:
+ 2002 Aleksey Gurtovoy
+ 2002 David Abrahams
+ 2001 Jens Maurer
+ 2001-2002 John Maddock
+ 2005 Markus Schoepflin
+License: BSL-1.0

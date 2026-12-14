@@ -1,0 +1,4 @@
+Files:
+ tests/test_cmd.sh
+Copyright: 2022 Google LLC
+License: Apache-2.0

@@ -1,0 +1,8 @@
+Files:
+ tools/build/src/tools/qcc.jam
+Copyright:
+ 2020 Alexander Karzhenkov
+ 2001 David Abrahams
+ 2002-2003 Rene Rivera
+ 2002-2003 Vladimir Prus
+License: BSL-1.0

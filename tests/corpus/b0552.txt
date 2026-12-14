@@ -1,0 +1,5 @@
+Files: src/corelib/text/qbytearraylist.h
+Copyright: 2016 Intel Corporation
+           2016 The Qt Company Ltd.
+           2014 by Southwest Research Institute (R)
+License: LGPL-3 or GPL-2

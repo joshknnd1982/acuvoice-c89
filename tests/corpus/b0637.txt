@@ -1,0 +1,4 @@
+Files: po/bg.po
+Copyright: Free Software Foundation
+           Zahari Yurukov
+License: LGPL-2+

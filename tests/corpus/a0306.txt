@@ -1,0 +1,17 @@
+Files:
+ libs/pool/test/pool_msvc_compiler_bug_test.cpp
+ tools/build/test/configuration.py
+ tools/build/test/conditionals_multiple.py
+ tools/build/test/collect_debug_info.py
+ tools/build/test/core_source_line_tracking.py
+ tools/build/test/default_toolset.py
+ tools/build/test/scanner_causing_rebuilds.py
+ tools/build/test/test_rc.py
+ tools/build/test/sort_rule.py
+ tools/build/test/core_action_output.py
+ tools/build/test/core_variables_in_actions.py
+ tools/build/test/generator_selection.py
+ tools/build/test/builtin_split_by_characters.py
+Copyright:
+ 2008, 2012 Jurko Gospodnetic
+License: BSL-1.0

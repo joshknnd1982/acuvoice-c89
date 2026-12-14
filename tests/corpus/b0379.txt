@@ -1,0 +1,4 @@
+Files: Magick++/lib/Magick++/TypeMetric.h
+Copyright: 2001-2002 Bob Friesenhahn <bfriesen@simple.dallas.tx.us>
+           2014, Dirk Lemstra
+License: Magick++

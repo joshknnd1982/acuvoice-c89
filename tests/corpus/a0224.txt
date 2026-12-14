@@ -1,0 +1,6 @@
+Files:
+ libs/spirit/include/boost/spirit/home/x3/support/traits/handles_container.hpp
+Copyright:
+ 2013 Agustin Berge
+ 2001-2011 Hartmut Kaiser
+License: BSL-1.0

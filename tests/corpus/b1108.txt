@@ -1,0 +1,7 @@
+Files: include/linux/uinput.h
+Copyright: 2002 Vojtech Pavlik
+           2002 Aristeu Sergio Rozanski Filho
+           2004 Micah Dowty
+           2006 Anssi Hannula
+           2014 Benjamin Tissoires
+License: GPL-2+

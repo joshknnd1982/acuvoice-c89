@@ -1,0 +1,5 @@
+Files: src/corelib/kernel/qcore_foundation.mm
+Copyright: 2014 Petroules Corporation.
+           2014 Samuel Gaist <samuel.gaist@edeltech.ch>
+           2016 The Qt Company Ltd.
+License: LGPL-3 or GPL-2

@@ -1,0 +1,7 @@
+Files: m4/ltoptions.m4
+ m4/ltsugar.m4
+ m4/lt~obsolete.m4
+Copyright: 2004-2005, 2007, 2009, 2011-2018, Free Software
+  2004-2005, 2007-2008, 2011-2018, Free Software
+  2004-2005, 2007-2009, 2011-2018, Free Software
+License: FSFULLR

@@ -1,0 +1,4 @@
+Files: Magick++/lib/Magick++/Drawable.h
+Copyright: 1999-2002 Bob Friesenhahn <bfriesen@simple.dallas.tx.us>
+           2014, Dirk Lemstra
+License: Magick++

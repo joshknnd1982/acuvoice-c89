@@ -1,0 +1,4 @@
+Files: tests/benchmarks/corelib/time/qtimezone/main.cpp
+Copyright: 2019 Crimson AS <info@crimson.no>
+           2018 Klarälvdalens Datakonsult AB, a KDAB Group company
+License: GPL-3 with Qt-1.0 exception

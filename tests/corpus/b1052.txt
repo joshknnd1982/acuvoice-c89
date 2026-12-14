@@ -1,0 +1,8 @@
+Files:
+ libs/intrusive/test/generic_assoc_test.hpp
+Copyright:
+ 2021 Daniel Steck
+ 2006-2021 Ion Gaztañaga
+ 2006-2021 Ion Gazta�aga
+ 2004-2006 Olaf Krzikalla
+License: BSL-1.0

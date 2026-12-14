@@ -1,0 +1,4 @@
+Files: contrib/gstreamer-plugin/pk-gstreamer-install.c
+Copyright: 2008, Bastien Nocera <bnocera@redhat.com>
+  2008, Richard Hughes <richard@hughsie.com>
+License: GPL-2+

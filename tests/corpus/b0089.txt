@@ -1,0 +1,15 @@
+Files:
+ libs/qvm/include/boost/qvm/vec_register3.hpp
+ libs/qvm/include/boost/qvm/detail/vec_register_impl.hpp
+ libs/qvm/include/boost/qvm/mat_operations.hpp
+ libs/qvm/include/boost/qvm/vec_register.hpp
+ libs/qvm/include/boost/qvm/vec_register4.hpp
+ libs/qvm/include/boost/qvm/vec_operations.hpp
+ libs/qvm/include/boost/qvm/vec_register2.hpp
+ libs/qvm/test/cmp_vv_test.cpp
+ libs/qvm/test/vec_register_test.cpp
+Copyright:
+ 2008-2022 Emil Dotchevski
+ 2008-2022 Reverge Studios, Inc
+ 2018-2019 agate-pris
+License: BSL-1.0

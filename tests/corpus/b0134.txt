@@ -1,0 +1,5 @@
+Files:
+ libs/math/reporting/performance/test_distributions_mode.cpp
+Copyright:
+ 2021 Victor Ananyev
+License: BSL-1.0

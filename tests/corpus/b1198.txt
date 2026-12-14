@@ -1,0 +1,4 @@
+Files: debian/po/pl.po
+Copyright: 2007 Wojciech Zaręba <wojtekz@comp.waw.pl>
+           2012, 2014 Michał Kułach <michal.kulach@gmail.com>
+License: GPL-2

@@ -1,0 +1,9 @@
+Files:
+ libs/geometry/include/boost/geometry/index/detail/rtree/pack_create.hpp
+Copyright:
+ 2011-2022 Adam Wulkiewicz
+ 2020 Brazil
+ 2020 Caian Benedicto
+ 2020 Campinas
+ 2019-2021 Oracle and/or its affiliates
+License: BSL-1.0

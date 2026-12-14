@@ -1,0 +1,9 @@
+Files: Source/WebInspectorUI/UserInterface/Images/*
+Copyright: 2014, Andreas Nilsson <nisses.mail@home.se>
+           2014, Andres Gomez <agomez@igalia.com>
+           2014, Barbara Muraus <barbara.muraus@gmail.com>
+           2014, Jakub Steiner <jimmac@gmail.com>
+           2014, Lapo Calamandrei <calamandrei@gmail.com>
+           2014, Nyall Dawson <nyall.dawson@gmail.com>
+           2014, LibreOffice design team
+License: CC-BY-SA-3.0

@@ -1,0 +1,3 @@
+Files: misc-utils/blkid.c
+Copyright: 2001 Andreas Dilger
+License: LGPL

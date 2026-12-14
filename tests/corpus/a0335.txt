@@ -1,0 +1,2 @@
+Copyright 1995-1997, Automatrix, Inc., all rights reserved.
+      Author: Skip Montanaro

@@ -1,0 +1,14 @@
+Files:
+ libs/math/example/numerical_derivative_example.cpp
+ libs/math/include/boost/math/special_functions/detail/bessel_jy_zero.hpp
+ libs/math/include/boost/math/special_functions/detail/airy_ai_bi_zero.hpp
+ libs/multiprecision/example/gauss_laguerre_quadrature.cpp
+ libs/multiprecision/example/exercise_threading_log_agm.cpp
+ libs/multiprecision/example/cpp_int_mul_timing.cpp
+ libs/multiprecision/example/standalone_bernoulli_tgamma.cpp
+ libs/multiprecision/test/test_cpp_dec_float_round.cpp
+ libs/multiprecision/test/git_issue_313.cpp
+ libs/multiprecision/test/test_complex.cpp
+Copyright:
+ 2012-2016, 2019-2022 Christopher Kormanyos
+License: BSL-1.0

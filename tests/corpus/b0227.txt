@@ -1,0 +1,6 @@
+Files:
+ tools/build/src/tools/vacpp.jam
+Copyright:
+ 2004 Toon Knapen
+ 2004 Vladimir Prus
+License: BSL-1.0

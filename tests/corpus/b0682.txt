@@ -1,0 +1,4 @@
+Files: debian/po/ca.po
+Copyright: 2004 Aleix Badia i Bosch <abadia@ica.es>
+           2008, 2009, 2010 Jordi Mallach <jordi@debian.org>
+License: GPL-2

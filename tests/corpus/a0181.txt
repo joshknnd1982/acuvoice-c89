@@ -1,0 +1,4 @@
+Copyrights:
+	(C) Kevin Hendricks, 2001-2002
+	Copyright (C) 2000 Bjoern Jacke
+	Copyright (C) 2002-2005, Laszlo Nemeth

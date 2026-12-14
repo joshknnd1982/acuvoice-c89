@@ -1,0 +1,4 @@
+Files: extensions/libxt_TEE.c
+Copyright: 2007, Sebastian Claßen <sebastian.classen [at] freenet.ag>
+           2007-2010, Jan Engelhardt <jengelh [at] medozas de>
+License: GPL-2

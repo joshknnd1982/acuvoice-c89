@@ -1,0 +1,7 @@
+Files: LAGraph/cmake_modules/CodeCoverage.cmake
+       LAGraph/cmake_modules/SuiteSparsePolicy.cmake
+       LAGraph/config/LAGraphConfig.cmake.in
+Copyright: 2012-2017, Lars Bilke
+           2022-2023, Timothy A. Davis
+           2019-2023, LAGraph Contributors
+License: BSD-3-clause

@@ -1,0 +1,3 @@
+Files: scripts/update-tl-stacked-conffile* scripts/postinst-tex scripts/postrm-tex
+Copyright: Copyright (C) 2012-2015 Norbert Preining <preining@logic.at>
+License: GPL-2+

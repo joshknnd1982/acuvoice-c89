@@ -1,0 +1,7 @@
+Files:
+ libs/graph/include/boost/graph/biconnected_components.hpp
+ libs/graph/test/bidir_vec_remove_edge.cpp
+Copyright:
+ 2004 Douglas Gregor
+ 2001, 2004 Jeremy G. Siek
+License: BSL-1.0

@@ -1,0 +1,6 @@
+Files: examples/network/network-chat/connection.cpp
+       examples/network/network-chat/peermanager.cpp
+       src/corelib/doc/snippets/code/src_corelib_global_qrandom.cpp
+Copyright: 2018 Intel Corporation
+           2016-2018 The Qt Company Ltd.
+License: BSD-3-clause

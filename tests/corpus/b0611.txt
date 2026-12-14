@@ -1,0 +1,7 @@
+Files:
+ libs/math/example/polynomial_arithmetic.cpp
+ libs/math/reporting/performance/test_gcd.cpp
+ libs/math/test/test_polynomial.cpp
+Copyright:
+ 2015-2016 Jeremy Murphy
+License: BSL-1.0

@@ -1,0 +1,7 @@
+Files:
+ libs/fusion/test/sequence/define_tpl_struct_inline.cpp
+ libs/fusion/test/sequence/define_struct_inline.cpp
+Copyright:
+ 2010, 2012 Christopher Schmidt
+ 2010, 2012 Nathan Ridge
+License: BSL-1.0

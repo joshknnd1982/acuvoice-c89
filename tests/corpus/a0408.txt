@@ -1,0 +1,3 @@
+Files: utils/pango-list.c
+Copyright: 2018 Google
+License: LGPL-2+

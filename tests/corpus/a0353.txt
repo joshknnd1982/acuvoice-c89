@@ -1,0 +1,4 @@
+Files: contrib/slapd-modules/cloak/cloak.c
+Copyright: Copyright 2008-2022 The OpenLDAP Foundation.
+           Portions Copyright 2008 Emmanuel Dreyfus
+License: OpenLDAP-2.8

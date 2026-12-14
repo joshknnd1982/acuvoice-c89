@@ -1,0 +1,3 @@
+Files: sha1-compress.c
+Copyright: 2001, 2004 Peter Gutmann, Andrew Kuchling, Niels Möller
+License: LGPL-3+ or GPL-2+

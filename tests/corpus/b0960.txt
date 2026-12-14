@@ -1,0 +1,11 @@
+Files:
+ libs/hana/benchmark/fold_left/execute.hana.tuple.erb.cpp
+ libs/hana/benchmark/fold_left/execute.fusion.list.erb.cpp
+ libs/hana/benchmark/fold_left/execute.fusion.vector.erb.cpp
+ libs/yap/cmake/dependencies.cmake
+ libs/yap/cmake/Disassemble.cmake
+ libs/stl_interfaces/cmake/dependencies.cmake
+Copyright:
+ 2013-2017 Louis Dionne
+ 2014, 2016-2017 T. Zachary Laine
+License: BSL-1.0

@@ -1,0 +1,8 @@
+Files:
+ tools/build/src/engine/timestamp.cpp
+Copyright:
+ 1993-2002 Christopher Seiwald
+ 2001-2004 David Abrahams
+ 2020 Nikita Kniazev
+ 1993-2002 Perforce Software, Inc
+License: BSL-1.0 and Jam

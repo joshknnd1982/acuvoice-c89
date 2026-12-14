@@ -1,0 +1,14 @@
+Files:
+ libs/math/doc/sf/ellint_carlson.qbk
+ libs/math/doc/sf/ellint_legendre.qbk
+ libs/math/include/boost/math/special_functions/ellint_d.hpp
+ libs/math/include/boost/math/special_functions/ellint_2.hpp
+ libs/math/include/boost/math/special_functions/detail/bessel_k0.hpp
+ libs/math/include/boost/math/special_functions/detail/bessel_i0.hpp
+ libs/math/include/boost/math/special_functions/detail/bessel_k1.hpp
+ libs/math/include/boost/math/special_functions/ellint_3.hpp
+ libs/math/include/boost/math/special_functions/ellint_1.hpp
+Copyright:
+ 2006, 2017 John Maddock
+ 2006 Xiaogang Zhang
+License: BSL-1.0

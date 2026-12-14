@@ -1,0 +1,4 @@
+Files: coders/fpx.c
+Copyright: 1999-2019, ImageMagick Studio LLC
+License: ImageMagick
+Comment: use a delegate but not compiled under debian

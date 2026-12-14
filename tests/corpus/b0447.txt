@@ -1,0 +1,2 @@
+Original XMMS plugin:
+    Kenton Varda <temporal@gauge3d.org>

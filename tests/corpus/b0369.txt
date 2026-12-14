@@ -1,0 +1,3 @@
+Files: *
+Copyright: 2012-2023, Daniel Holth <dholth@fastmail.fm> and contributors.
+License: Expat

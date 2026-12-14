@@ -1,0 +1,28 @@
+Files:
+ libs/chrono/example/simulated_thread_interface_demo.cpp
+ libs/chrono/example/i_dont_like_the_default_duration_behavior.cpp
+ libs/chrono/example/test_clock2.cpp
+ libs/chrono/example/min_time_point.cpp
+ libs/chrono/example/miscellaneous.cpp
+ libs/chrono/example/saturating.cpp
+ libs/chrono/example/xtime.cpp
+ libs/chrono/example/test_duration.cpp
+ libs/chrono/example/cycle_count.cpp
+ libs/chrono/example/explore_limits.cpp
+ libs/chrono/example/test_clock.cpp
+ libs/chrono/example/manipulate_clock_object.cpp
+ libs/chrono/example/test_special_values.cpp
+ libs/chrono/doc/chrono.qbk
+ libs/chrono/include/boost/chrono/duration.hpp
+ libs/chrono/include/boost/chrono/time_point.hpp
+ libs/chrono/include/boost/chrono/system_clocks.hpp
+ libs/ratio/example/duration.hpp
+ libs/ratio/doc/ratio.qbk
+ libs/ratio/include/boost/ratio/detail/overflow_helpers.hpp
+ libs/ratio/include/boost/ratio/ratio_fwd.hpp
+ libs/ratio/include/boost/ratio/ratio.hpp
+Copyright:
+ 2006, 2008 Beman Dawes
+ 2008 Howard Hinnant
+ 2009-2018 Vicente J. Botet Escriba
+License: BSL-1.0

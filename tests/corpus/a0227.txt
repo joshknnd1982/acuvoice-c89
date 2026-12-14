@@ -1,0 +1,7 @@
+Files:
+ libs/spirit/include/boost/spirit/home/qi/numeric/uint.hpp
+Copyright:
+ 2011 Bryce Lelbach
+ 2011 Jan Frederick Eick
+ 2001-2011 Joel de Guzman
+License: BSL-1.0

@@ -1,0 +1,12 @@
+Files:
+ libs/spirit/classic/example/fundamental/more_calculators/ast_calc2.cpp
+ libs/spirit/classic/example/fundamental/tree_calc_grammar.hpp
+ libs/spirit/classic/example/fundamental/parse_tree_calc1.cpp
+ libs/spirit/classic/example/fundamental/ast_calc.cpp
+ libs/spirit/classic/test/ast_calc_tests.cpp
+ libs/spirit/classic/test/multi_pass_tests.cpp
+ libs/spirit/include/boost/spirit/home/classic/utility/escape_char.hpp
+ libs/spirit/include/boost/spirit/home/classic/utility/flush_multi_pass.hpp
+Copyright:
+ 2001-2003 Daniel Nuffer
+License: BSL-1.0

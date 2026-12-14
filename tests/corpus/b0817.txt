@@ -1,0 +1,5 @@
+Files: gst/camerabin/gstinputselector.h
+Copyright: 2003, Julien Moutte <julien@moutte.net>
+  2005, Ronald S. Bultje <rbultje@ronald.bitfreak.net>
+  2008, Nokia Corporation. (contact <stefan.kost@nokia.com>)
+License: LGPL-2+

@@ -1,0 +1,4 @@
+Files: tests/manual/xembed-raster/gtk-embedder.py
+       tests/manual/xembed-widgets/gtk-embedder.py
+Copyright: 2013 Canonical, Ltd.
+License: GPL-3 with Qt-1.0 exception

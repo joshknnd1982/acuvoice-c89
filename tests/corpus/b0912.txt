@@ -1,0 +1,16 @@
+Files: src/3rdparty/libjpeg/src/*
+Copyright: 2009-2023 D. R. Commander
+           2011-2016 Siarhei Siamashka
+           2015-2022 Matthieu Darbois
+           2015 Intel Corporation
+           2015-2022 Google, Inc.
+           2013-2014 MIPS Technologies, Inc.
+           2013-2014 Linaro Limited
+           2009-2011 Nokia Corporation and/or its subsidiary(-ies)
+           2009-2012 Pierre Ossman for Cendio AB
+           1999-2006 MIYASAKA Masaru
+           1991-2020 Thomas G. Lane, Guido Vollbeding
+           2018 Matthias Räncker
+           2019-2020 Arm Limited
+           2021 Alex Richardson
+License: libjpeg and BSD-3-clause and Zlib

@@ -1,0 +1,4 @@
+Files: gst/hls/gsthlsdemux.h
+Copyright: 2010, Andoni Morales Alastruey <ylatuya@gmail.com>
+  2010, Marc-Andre Lureau <marcandre.lureau@gmail.com>
+License: LGPL-2+

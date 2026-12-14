@@ -1,0 +1,3 @@
+Files: src/3rdparty/masm/*
+Copyright: 2003-2018 Apple Inc.
+License: BSD-2-clause

@@ -1,0 +1,8 @@
+Files:
+ libs/spirit/include/boost/spirit/home/classic/iterator/impl/position_iterator.ipp
+ libs/spirit/include/boost/spirit/home/classic/iterator/position_iterator.hpp
+Copyright:
+ 2003 Giovanni Bajo
+ 2002-2006 Hartmut Kaiser
+ 2002 Juan Carlos Arevalo-Baeza
+License: BSL-1.0

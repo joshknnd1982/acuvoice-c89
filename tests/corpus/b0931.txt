@@ -1,0 +1,4 @@
+Files: xdiff/xhistogram.c
+Copyright: © 2010, Google Inc.
+           and other copyright owners as documented in JGit's IP log.
+License: EDL-1.0

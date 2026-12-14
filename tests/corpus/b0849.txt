@@ -1,0 +1,6 @@
+Files:
+ libs/spirit/example/qi/expect.cpp
+ libs/spirit/include/boost/spirit/home/qi/directive/expect.hpp
+Copyright:
+ 2016 Frank Hein
+License: BSL-1.0

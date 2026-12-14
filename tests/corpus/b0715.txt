@@ -1,0 +1,4 @@
+Files: silk/fixed/arm/warped_autocorrelation_FIX_neon_intr.c
+ silk/tests/test_unit_LPC_inv_pred_gain.c
+Copyright: 2017, Google Inc., Jean-Marc Valin
+License: BSD-3-clause

@@ -1,0 +1,5 @@
+Files:
+ libs/iterator/test/next_prior_test.cpp
+Copyright:
+ 2003 Daniel Walker
+License: BSL-1.0

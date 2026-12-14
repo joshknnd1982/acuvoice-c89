@@ -1,0 +1,4 @@
+# https://github.com/google/skia/blob/master/LICENSE
+Files: tarballs/skia*
+Copyright: Copyright (c) 2011 Google Inc.
+License: BSD-3-clause

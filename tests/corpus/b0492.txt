@@ -1,0 +1,1 @@
+GNU Binutils is Copyright (C) 1990-2023 Free Software Foundation, Inc.

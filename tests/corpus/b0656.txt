@@ -1,0 +1,11 @@
+Files: tests/auto/cmake/mockplugins/mock1plugin/qmock1plugin.h
+       tests/auto/cmake/mockplugins/mock2plugin/qmock2plugin.h
+       tests/auto/cmake/mockplugins/mock3plugin/qmock3plugin.h
+       tests/auto/cmake/mockplugins/mock4plugin/qmock4plugin.h
+       tests/auto/cmake/mockplugins/mock5plugin/qmock5plugin.h
+       tests/auto/cmake/mockplugins/mock6plugin/qmock6plugin.h
+       tests/auto/cmake/mockplugins/mockplugins1/qmockplugin.h
+       tests/auto/cmake/mockplugins/mockplugins3/qmockauxplugin.h
+       tests/auto/cmake/test_import_plugins/main.cpp
+Copyright: 2018 Kitware, Inc.
+License: BSD-3-clause

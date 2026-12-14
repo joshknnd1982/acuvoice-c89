@@ -1,0 +1,4 @@
+Files: thirdparty/libtiff/tif_fax3.h
+Copyright: 1990-1997 Sam Leffler
+ 1991-1997 Silicon Graphics, Inc.
+License: LIBTIFF

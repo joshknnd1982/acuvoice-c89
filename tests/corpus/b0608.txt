@@ -1,0 +1,7 @@
+Files:
+ tools/build/src/build/version.jam
+Copyright:
+ 2008, 2012 Jurko Gospodnetic
+ 2021 Nikita Kniazev
+ 2002-2004, 2006 Vladimir Prus
+License: BSL-1.0

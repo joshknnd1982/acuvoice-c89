@@ -1,0 +1,12 @@
+Files: atspi/atspi-action.h
+  atspi/atspi-application.h
+  atspi/atspi-component.h
+  atspi/atspi-device-listener-private.h
+  atspi/atspi-document.h
+  atspi/atspi-editabletext.h
+  atspi/atspi-object.h
+  atspi/atspi-private.h
+  atspi/atspi-registry.h
+  atspi/atspi-types.h
+Copyright: 2002, Ximian, Inc.
+License: LGPL-2.1+

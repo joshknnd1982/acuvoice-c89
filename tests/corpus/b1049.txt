@@ -1,0 +1,2 @@
+Files with other licenses than the Python License
+-------------------------------------------------

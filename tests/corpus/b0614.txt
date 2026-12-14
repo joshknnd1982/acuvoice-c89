@@ -1,0 +1,5 @@
+Files: gst/mpegtsdemux/tsdemux.h
+ sys/dvb/parsechannels.c
+Copyright: 2008, Zaheer Abbas Merali
+  2009, Zaheer Abbas Merali
+License: LGPL-2+

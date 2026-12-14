@@ -1,0 +1,7 @@
+Files:
+ bootstrap.sh
+Copyright:
+ 2005-2006 Douglas Gregor
+ 2019-2021 René Ferdinand Rivera Morell
+ 2006 The Trustees of Indiana University
+License: BSL-1.0

@@ -1,0 +1,9 @@
+Files: tests/auto/quick/qquickfontloader/data/daniel.ttf
+       tests/auto/quick/qquickfontloader_static/data/font.ttf
+Copyright: Daniel Midgley
+License: daniel-font
+ This font is free for anything you'd like to do with it, commercial or not.
+ No need to ask -- just enjoy.
+Comment:
+ https://www.dafont.com/daniel.font
+ http://goodreasonblog.com/fontery/

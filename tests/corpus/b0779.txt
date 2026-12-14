@@ -1,0 +1,3 @@
+Files: tests/benchmarks/gstbufferstress.c
+Copyright: <2009> Edward Hervey <bilboed@bilboed.com>
+License: LGPL-2+

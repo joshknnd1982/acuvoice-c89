@@ -1,0 +1,7 @@
+Files:
+ libs/gil/test/core/image_processing/kernel_fixed.cpp
+ libs/gil/test/core/image_processing/kernel.cpp
+Copyright:
+ 2019 Mateusz Loskot
+ 2019 Miral Shah
+License: BSL-1.0

@@ -1,0 +1,10 @@
+Files:
+ libs/spirit/classic/example/techniques/no_rules_with_typeof/rule_parser_2_2.cpp
+ libs/spirit/classic/example/techniques/no_rules_with_typeof/rule_parser_2_1.cpp
+ libs/fusion/example/performance/functional.cpp
+ libs/fusion/include/boost/fusion/support/sequence_base.hpp
+ libs/fusion/include/boost/fusion/support/pair.hpp
+Copyright:
+ 2001-2011 Joel de Guzman
+ 2006-2007 Tobias Schwinger
+License: BSL-1.0

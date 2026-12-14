@@ -1,0 +1,4 @@
+libquadmath/math/log10q.c:
+  Cephes Math Library Release 2.2:  January, 1991
+  Copyright 1984, 1991 by Stephen L. Moshier
+  Adapted for glibc November, 2001

@@ -1,0 +1,7 @@
+Files:
+ libs/graph/include/boost/graph/graphml.hpp
+ libs/graph/src/graphml.cpp
+Copyright:
+ 2004, 2009 The Trustees of Indiana University
+ 2006 Tiago de Paula Peixoto
+License: BSL-1.0

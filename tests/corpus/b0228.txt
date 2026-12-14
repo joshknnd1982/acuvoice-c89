@@ -1,0 +1,11 @@
+Files: p11-kit/frob-setuid.c
+ p11-kit/test-filter.c
+ p11-kit/test-log.c
+ p11-kit/test-log3.c
+ p11-kit/test-managed.c
+ p11-kit/test-modules.c
+ p11-kit/test-proxy.c
+ p11-kit/test-proxy3.c
+ p11-kit/test-server.c
+Copyright: 2012-2023, Red Hat Inc
+License: BSD-3-clause

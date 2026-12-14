@@ -1,0 +1,11 @@
+Files:
+ glib/gen-unicode-tables.pl
+ glib/tests/gen-casefold-txt.py
+ glib/tests/gen-casemap-txt.py
+ po/po2tbl.sed.in
+ tools/glib-gettextize.in
+Copyright:
+ 1989-2001 Free Software Foundation, Inc
+ 2001 Red Hat Software
+ 1998-1999 Tom Tromey
+License: GPL-2+

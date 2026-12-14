@@ -1,0 +1,10 @@
+Files:
+ libs/geometry/doc/quickref.xml
+Copyright:
+ 2013-2015 Adam Wulkiewicz
+ 2009-2015 Barend Gehrels
+ 2009-2015 Bruno Lalande
+ 2009-2015 Mateusz Loskot
+ 2014-2020 Oracle and/or its affiliates
+ 2018 Yaghyavardhan Singh Khangarot
+License: BSL-1.0

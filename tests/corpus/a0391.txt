@@ -1,0 +1,2 @@
+This package was debianized by Gopal Narayanan <Gopal Narayanan
+<gopal@debian.org> on Thu, 2 Nov 2000 10:12:15 -0500.

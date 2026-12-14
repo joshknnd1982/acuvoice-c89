@@ -1,0 +1,4 @@
+Files: *
+Copyright: 1990-2024 Timothy A. Davis
+           2004-2024 University of Florida
+License: LGPL-2.1+

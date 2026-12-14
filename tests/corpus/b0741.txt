@@ -1,0 +1,4 @@
+Files: CHOLMOD/SuiteSparse_metis/GKlib/ms_inttypes.h
+       CHOLMOD/SuiteSparse_metis/GKlib/ms_stdint.h
+Copyright: 2006 Alexander Chemeris
+License: BSD-3-clause

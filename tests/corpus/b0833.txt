@@ -1,0 +1,4 @@
+Files: config.guess
+ config.sub
+Copyright: 1992-2022, Free Software Foundation, Inc.
+License: GPL-3+ with Autoconf-data exception

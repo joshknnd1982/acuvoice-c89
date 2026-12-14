@@ -1,0 +1,6 @@
+Files: lib/blkid/*
+       misc/blkid.c
+Copyright: 1999, 2001 by Andries Brouwer
+           1994-1997, 1999-2004 Theodore Ts'o <tytso@mit.edu>
+           2001 Andreas Dilger
+License: LGPL-2

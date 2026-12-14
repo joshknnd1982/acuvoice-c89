@@ -1,0 +1,2 @@
+Copyright (c) 2001 Christopher G. Demetriou
+All rights reserved.

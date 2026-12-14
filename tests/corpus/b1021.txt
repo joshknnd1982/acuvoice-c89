@@ -1,0 +1,23 @@
+Files: src/psaux/psarrst.c
+       src/psaux/psarrst.h
+       src/psaux/psblues.c
+       src/psaux/psblues.h
+       src/psaux/pserror.c
+       src/psaux/pserror.h
+       src/psaux/psfixed.h
+       src/psaux/psfont.c
+       src/psaux/psfont.h
+       src/psaux/psft.c
+       src/psaux/psft.h
+       src/psaux/psglue.h
+       src/psaux/pshints.c
+       src/psaux/pshints.h
+       src/psaux/psintrp.c
+       src/psaux/psintrp.h
+       src/psaux/psread.c
+       src/psaux/psread.h
+       src/psaux/psstack.c
+       src/psaux/psstack.h
+       src/psaux/pstypes.h
+Copyright: 2006-2014 Adobe Systems Incorporated
+License: FTL

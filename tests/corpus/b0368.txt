@@ -1,0 +1,3 @@
+Files: tarballs/Java-WebSocket*
+Copyright: Copyright (c) 2010-2020 Nathan Rajlich
+License: MIT

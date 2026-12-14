@@ -1,0 +1,7 @@
+Files: ext/B/*
+Copyright:
+ Copyright (c) 1996, 1997, 1998 Malcolm Beattie
+License: GPL-1+ or Artistic
+Comment:
+ You may distribute under the terms of either the GNU General Public
+ License or the Artistic License, as specified in the README file.

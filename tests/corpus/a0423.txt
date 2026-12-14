@@ -1,0 +1,3 @@
+Files: builds/unix/install-sh
+Copyright: 1994 X Consortium
+License: Expat

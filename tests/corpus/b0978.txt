@@ -1,0 +1,6 @@
+Files:
+ polkit-pkla-compat/test/mocklibc/*
+ subprojects/packagecache/mocklibc-1.0.tar.gz
+ test/mocklibc/*
+Copyright: 2011 Google Inc.
+License: Apache-2.0

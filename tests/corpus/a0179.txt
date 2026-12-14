@@ -1,0 +1,4 @@
+Files: src/network/ssl/qssldiffiehellmanparameters_openssl.cpp
+Copyright: 2015 Mikkel Krautz <mikkel@krautz.dk>
+           2016 Richard J. Moore <rich@kde.org>
+License: LGPL-3 or GPL-2

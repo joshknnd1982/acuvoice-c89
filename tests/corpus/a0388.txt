@@ -1,0 +1,3 @@
+Files: Magick++/lib/ResourceLimits.cpp
+Copyright: 2014, Dirk Lemstra
+License: Magick++

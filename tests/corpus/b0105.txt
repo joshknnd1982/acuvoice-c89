@@ -1,0 +1,3 @@
+Files: ext/pdo_odbc/odbc_driver.c
+Copyright: 1999-2015 The PHP Group.
+License: PHP-3.0

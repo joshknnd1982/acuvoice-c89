@@ -1,0 +1,4 @@
+Files: m4/libtool.m4
+ ltmain.sh
+Copyright: 1996-2022, Free Software Foundation, Inc.
+License: GPL-2+ with Libtool exception

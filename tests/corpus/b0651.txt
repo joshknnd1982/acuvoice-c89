@@ -1,0 +1,3 @@
+Files: none/tests/ppc*/*
+Copyright: 2007-2012 IBM
+License: GPL-2.0+

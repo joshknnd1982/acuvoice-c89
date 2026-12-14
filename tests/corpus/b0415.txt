@@ -1,0 +1,3 @@
+(a) The FSF’s Back-Cover Text is: "You have the freedom to copy and
+   modify this GNU manual. Buying copies from the FSF supports it in
+   developing GNU and promoting software freedom."

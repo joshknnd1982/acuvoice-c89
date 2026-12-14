@@ -1,0 +1,3 @@
+Files: po/de.po
+Copyright: 2000 Thomas Schultz <tststs@gmx.de>
+License: GPL-2+

@@ -1,0 +1,6 @@
+Files: tests/auto/qml/qmllint/tst_qmllint.cpp
+       tests/auto/quick/qquickanimations/data/animatorInvalidTargetCrash.qml
+       tests/benchmarks/qml/qqmlchangeset/tst_qqmlchangeset.cpp
+       tools/qmllint/main.cpp
+Copyright: 2016-2017 Klarälvdalens Datakonsult AB, a KDAB Group company
+License: GPL-3 with Qt-1.0 exception

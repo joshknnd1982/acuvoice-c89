@@ -1,0 +1,3 @@
+Files: examples/sndfilehandle.cc
+Copyright: 2007-2011, Erik de Castro Lopo <erikd@mega-nerd.com>
+License: GPL-2+

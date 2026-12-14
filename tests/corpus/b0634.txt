@@ -1,0 +1,3 @@
+Files: install-sh
+Copyright: 1994, X Consortium
+License: X11

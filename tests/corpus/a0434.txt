@@ -1,0 +1,3 @@
+Files: *
+Copyright: 2010-2023 Debian.
+License: GPL-2+

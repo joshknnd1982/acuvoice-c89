@@ -1,0 +1,21 @@
+Files:
+ runtime/compiler/powershell.vim
+ runtime/doc/ft_ps1.txt
+ runtime/ftplugin/kotlin.vim
+ runtime/ftplugin/ps1.vim
+ runtime/ftplugin/ps1xml.vim
+ runtime/ftplugin/swift.vim
+ runtime/ftplugin/swiftgyb.vim
+ runtime/indent/kotlin.vim
+ runtime/indent/ps1.vim
+ runtime/syntax/kotlin.vim
+ runtime/syntax/ps1.vim
+ runtime/syntax/ps1xml.vim
+ runtime/syntax/sil.vim
+ runtime/syntax/swift.vim
+ runtime/syntax/swiftgyb.vim
+Copyright:
+ 2014-2020 Apple Inc. and the Swift project authors
+ 2005-2021 Peter Provost
+ Alexander Udalov
+License: Apache

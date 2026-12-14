@@ -1,0 +1,6 @@
+Files: debian/*
+Copyright:
+ 2011-2013 Alessio Treglia <alessio@debian.org>
+ 2008 Christophe Mutricy <xtophe@videolan.org>,
+ 2014-2020 Sebastian Ramacher <sramacher@debian.org>
+License: GPL-2+

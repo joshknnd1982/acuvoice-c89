@@ -1,0 +1,6 @@
+Following files are under special license:
+==========================================
+palm/arm_flite/pealstub.c
+palm/include/peal.h
+palm/include/pealstub.h
+palm/m68k_flite/peal.c

@@ -1,0 +1,3 @@
+Files: contrib/freebsd/include/linux/uinput.h
+Copyright: no-info-found
+License: GPL-2+

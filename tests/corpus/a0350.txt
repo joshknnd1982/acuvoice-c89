@@ -1,0 +1,9 @@
+Files:
+ libs/numeric/odeint/include/boost/numeric/odeint/external/viennacl/viennacl_operations.hpp
+ libs/numeric/odeint/include/boost/numeric/odeint/external/viennacl/viennacl_resize.hpp
+ libs/numeric/odeint/include/boost/numeric/odeint/external/vexcl/vexcl_resize.hpp
+Copyright:
+ 2012 Denis Demidov
+ 2012 Karsten Ahnert
+ 2012 Mario Mulansky
+License: BSL-1.0

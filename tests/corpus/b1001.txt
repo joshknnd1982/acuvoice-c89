@@ -1,0 +1,7 @@
+Files:
+ libs/gil/test/header/main.cpp
+ libs/geometry/test/headers/main.cpp
+Copyright:
+ 2007-2015 Andrey Semashev
+ 2018 Mateusz Loskot
+License: BSL-1.0

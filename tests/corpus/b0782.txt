@@ -1,0 +1,8 @@
+Files:
+ libs/spirit/test/qi/regression_one_element_fusion_sequence.cpp
+ libs/spirit/test/qi/regression_attr_with_action.cpp
+ libs/spirit/test/qi/regression_clear.cpp
+Copyright:
+ 2010 Daniel James
+ 2001-2011 Hartmut Kaiser
+License: BSL-1.0

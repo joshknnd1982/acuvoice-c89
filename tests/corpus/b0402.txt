@@ -1,0 +1,9 @@
+copyright (C) 1996 Simon Tatham and Julian Hall
+  Copyright (C) 1999 by Andrew Zabolotny
+  Copyright (C) 1991-1998 SciTech Software, Inc.
+  Copyright 1996-2010 The NASM Authors
+  Copyright 1998-2003, O'Reilly & Associates
+  Copyright (c) 1996,99 Julian Hall. All rights reserved.
+  Copyright (c) 2002 RET & COM Research.
+  Copyright (C) 1998-2000 by DooM Legacy Team.
+  copyright (C) 1998 John S. Fine

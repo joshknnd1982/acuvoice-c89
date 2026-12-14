@@ -1,0 +1,3 @@
+Files: debian/patches/40-amalgamation_configure.patch
+Copyright: Jan Palus <atler@pld-linux.org>
+License: public-domain

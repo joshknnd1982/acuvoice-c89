@@ -1,0 +1,4 @@
+Files: po/tk.po
+Copyright: Free Software Foundation
+           Mühemmet Amut
+License: LGPL-2+

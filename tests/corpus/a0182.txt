@@ -1,0 +1,11 @@
+Files: atspi/atspi-action.c
+  atspi/atspi-application.c
+  atspi/atspi-component.c
+  atspi/atspi-document.c
+  atspi/atspi-editabletext.c
+  atspi/atspi-object.c
+  atspi/atspi-registry.c
+  atspi/atspi.h
+Copyright: 2001, 2002, Ximian, Inc.
+  2001, 2002, Sun Microsystems Inc.
+License: LGPL-2.1+

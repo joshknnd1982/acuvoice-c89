@@ -1,0 +1,4 @@
+Files: tests/libtest/lib1908.c
+ tests/libtest/lib1910.c
+Copyright: 2013-2022, Linus Nielsen Feltzing, <linus@haxx.se>
+License: curl

@@ -1,0 +1,3 @@
+Files: sys/fbdev/gstfbdevsink.c
+Copyright: 2007, Sean D'Epagnier <sean@depagnier.com>
+License: LGPL-2+

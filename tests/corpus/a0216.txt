@@ -1,0 +1,10 @@
+Files:
+ libs/sort/include/boost/sort/common/scheduler.hpp
+ libs/sort/include/boost/sort/common/time_measure.hpp
+ libs/sort/include/boost/sort/common/stack_cnc.hpp
+ libs/sort/include/boost/sort/common/util/circular_buffer.hpp
+ libs/sort/include/boost/sort/common/deque_cnc.hpp
+ libs/sort/include/boost/sort/common/pivot.hpp
+Copyright:
+ 2010, 2015 Francisco Jose Tapia
+License: BSL-1.0

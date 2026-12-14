@@ -1,0 +1,11 @@
+Files: gst/gaudieffects/gstburn.c
+ gst/gaudieffects/gstburn.h
+ gst/gaudieffects/gstchromium.c
+ gst/gaudieffects/gstdilate.c
+ gst/gaudieffects/gstdilate.h
+ gst/gaudieffects/gstdodge.c
+ gst/gaudieffects/gstexclusion.c
+ gst/gaudieffects/gstsolarize.c
+ gst/gaudieffects/gstsolarize.h
+Copyright: 2010, Luis de Bethencourt <luis@debethencourt.com>
+License: MIT/X11 (BSD like) LGPL-2+

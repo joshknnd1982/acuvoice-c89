@@ -1,0 +1,3 @@
+Files: SPQR/*
+Copyright: 2008-2024 Timothy A. Davis, Sanjay Ranka, Sencer Nuri Yeralan and Wissam Sid-Lakhdar
+License: GPL-2+

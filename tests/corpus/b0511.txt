@@ -1,0 +1,6 @@
+Files:
+ libs/range/include/boost/range/algorithm_ext/is_sorted.hpp
+Copyright:
+ 2010 Bryce Lelbach
+ 2009 Neil Groves
+License: BSL-1.0

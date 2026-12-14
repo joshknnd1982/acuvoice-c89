@@ -1,0 +1,9 @@
+Files:
+ libs/gil/example/harris.cpp
+ libs/gil/example/sobel_scharr.cpp
+ libs/gil/include/boost/gil/extension/image_processing/diffusion.hpp
+ libs/gil/include/boost/gil/image_processing/numeric.hpp
+Copyright:
+ 2019-2020 Olzhas Zhumabek
+ 2021 Pranam Lashkari
+License: BSL-1.0

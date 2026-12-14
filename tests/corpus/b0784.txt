@@ -1,0 +1,4 @@
+Files: libraries/liblutil/uuid.c
+Copyright: Copyright 2000-2022 The OpenLDAP Foundation.
+           Portions Copyright 2000-2003 Kurt D. Zeilenga.
+License: OpenLDAP-2.8

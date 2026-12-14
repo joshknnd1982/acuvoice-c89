@@ -1,0 +1,21 @@
+Files:
+ libs/numeric/odeint/doc/details_steppers.qbk
+ libs/numeric/odeint/doc/tutorial_chaotic_system.qbk
+ libs/numeric/odeint/doc/tutorial_harmonic_oscillator.qbk
+ libs/numeric/odeint/doc/concepts/error_stepper.qbk
+ libs/numeric/odeint/doc/concepts/stepper.qbk
+ libs/numeric/odeint/doc/tutorial_stiff_systems.qbk
+ libs/numeric/odeint/doc/stepper_table.qbk
+ libs/numeric/odeint/doc/getting_started.qbk
+ libs/numeric/odeint/doc/tutorial_solar_system.qbk
+ libs/numeric/odeint/doc/details_state_types_algebras_operations.qbk
+ libs/numeric/odeint/doc/details_generation_functions.qbk
+ libs/numeric/odeint/doc/tutorial_special_topics.qbk
+ libs/numeric/odeint/doc/tutorial_thrust_cuda.qbk
+ libs/numeric/odeint/doc/tutorial_vexcl_opencl.qbk
+ libs/numeric/odeint/doc/details_iterators.qbk
+Copyright:
+ 2011-2015 Karsten Ahnert
+ 2011-2015 Mario Mulansky
+ 2012 Sylwester Arabas
+License: BSL-1.0

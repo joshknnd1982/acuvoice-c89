@@ -1,0 +1,6 @@
+Files:
+ tools/build/src/engine/md5.h
+ tools/build/src/engine/md5.cpp
+Copyright:
+ 1999-2000, 2002 Aladdin Enterprises
+License: Zlib

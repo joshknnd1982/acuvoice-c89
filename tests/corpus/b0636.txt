@@ -1,0 +1,4 @@
+Files: m4/ax_cxx_namespaces.m4
+Copyright: 2008, Todd Veldhuizen
+           2008, Luc Maisonobe <luc@spaceroots.org>
+License: GNU-All-Permissive-License

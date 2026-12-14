@@ -1,0 +1,1 @@
+Styles: \prt="business"\ business \prt="emphatic"\ emphatic \prt="stock"\ AAPL 123.5 \prt="html"\ <b>bold</b>.

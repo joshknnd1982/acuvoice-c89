@@ -1,0 +1,8 @@
+Files:
+ libs/config/include/boost/config/stdlib/stlport.hpp
+ libs/config/include/boost/config/stdlib/sgi.hpp
+Copyright:
+ 2001 Darin Adler
+ 2001-2003 Jens Maurer
+ 2001-2003 John Maddock
+License: BSL-1.0

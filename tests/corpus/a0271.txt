@@ -1,0 +1,6 @@
+Copyright (C) 1999-2023 by The D Language Foundation, All Rights Reserved
+All Rights Reserved
+written by Walter Bright
+http://www.digitalmars.com
+License for redistribution is by either the Artistic License or
+the GNU General Public License (v1).

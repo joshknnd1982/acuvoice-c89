@@ -1,0 +1,7 @@
+Files:
+ libs/range/include/boost/range/adaptor/ref_unwrapped.hpp
+Copyright:
+ 2006-2008 Neil Groves
+ 2015 Robin Eckert
+ 2006-2008 Thorsten Ottosen
+License: BSL-1.0

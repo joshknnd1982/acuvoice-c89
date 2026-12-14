@@ -1,0 +1,4 @@
+Files: src/testlib/qteamcitylogger.cpp
+       src/testlib/qteamcitylogger_p.h
+Copyright: 2016 Borgar Ovsthus
+License: LGPL-3 or GPL-2

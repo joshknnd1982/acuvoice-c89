@@ -1,0 +1,7 @@
+Files:
+ libs/spirit/include/boost/spirit/home/classic/iterator/position_iterator_fwd.hpp
+ libs/spirit/include/boost/spirit/home/support/iterators/multi_pass_fwd.hpp
+Copyright:
+ 2001-2011 Hartmut Kaiser
+ 2006-2007 Tobias Schwinger
+License: BSL-1.0

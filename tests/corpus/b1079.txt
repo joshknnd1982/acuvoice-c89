@@ -1,0 +1,10 @@
+Files: src/qml/jsruntime/qv4arrayiterator.cpp
+       src/qml/jsruntime/qv4arrayiterator_p.h
+       src/qml/jsruntime/qv4arrayobject.cpp
+       src/qml/jsruntime/qv4objectproto.cpp
+       src/qml/jsruntime/qv4stringiterator.cpp
+       src/qml/qml/qqmlimport.cpp
+       src/qmltest/quicktestresult.cpp
+Copyright: 2017-2018 Crimson AS <info@crimson.no>
+           2016-2018 The Qt Company Ltd.
+License: LGPL-3 or GPL-2+

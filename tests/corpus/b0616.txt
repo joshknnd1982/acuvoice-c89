@@ -1,0 +1,3 @@
+Files: src/android/jar/src/org/qtproject/qt5/android/CursorHandle.java
+Copyright: 2016 Olivier Goffart <ogoffart@woboq.com>
+License: LGPL-3 or GPL-2

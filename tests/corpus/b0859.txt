@@ -1,0 +1,7 @@
+Files:
+ tools/build/example/user-config.jam
+Copyright:
+ 2003, 2005 Douglas Gregor
+ 2004 John Maddock
+ 2002-2004, 2007 Vladimir Prus
+License: BSL-1.0

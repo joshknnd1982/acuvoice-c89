@@ -1,0 +1,9 @@
+Files:
+ libs/numeric/odeint/doc/examples_table.qbk
+ libs/numeric/odeint/doc/odeint.qbk
+Copyright:
+ 2009-2013 Karsten Ahnert
+ 2011-2013 Mario Mulansky
+ 2013 Pascal Germroth
+ 2012 Sylwester Arabas
+License: BSL-1.0

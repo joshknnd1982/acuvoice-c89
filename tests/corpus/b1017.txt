@@ -1,0 +1,6 @@
+Files:
+ libs/dll/*
+Copyright:
+ Antony Polukhin
+ Renato Tegon Forti
+License: BSL-1.0

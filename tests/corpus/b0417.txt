@@ -1,0 +1,7 @@
+Files:
+ tools/build/src/tools/clang-darwin.jam
+Copyright:
+ 2020-2021 Nikita Kniazev
+ 2007 Noel Belcourt
+ 2004 Vladimir Prus
+License: BSL-1.0

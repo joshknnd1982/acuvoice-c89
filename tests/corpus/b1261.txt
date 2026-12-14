@@ -1,0 +1,4 @@
+Files: *
+Copyright: The Internet Assigned Numbers Authority (IANA)
+License: public-domain
+ This database is in the public domain.

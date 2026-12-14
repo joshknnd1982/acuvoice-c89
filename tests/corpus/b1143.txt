@@ -1,0 +1,9 @@
+Files:
+ tools/boostbook/dtd/boostbook.dtd
+ tools/boostbook/dtd/1.1/boostbook.dtd
+ tools/docca/example/boostbook.dtd
+Copyright:
+ 2003-2004 Douglas Gregor
+ 2007 Frank Mori Hess
+ 2002 Peter Simons
+License: BSL-1.0

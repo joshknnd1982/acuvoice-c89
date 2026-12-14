@@ -1,0 +1,2 @@
+Debian splits the GNU Compiler Collection into packages for each language,
+library, and documentation as follows:

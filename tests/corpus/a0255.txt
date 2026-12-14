@@ -1,0 +1,9 @@
+Files:
+ libs/geometry/doc/reference/io/to_wkt.qbk
+ libs/geometry/doc/src/examples/io/from_wkt.cpp
+Copyright:
+ 2020 Baidyanath Kundu
+ 2009-2014 Barend Gehrels
+ 2020 Haldia
+ 2020 India
+License: BSL-1.0

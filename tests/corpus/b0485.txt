@@ -1,0 +1,1 @@
+* The file posix/runtests.c is copyright Tom Lord:

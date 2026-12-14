@@ -1,0 +1,5 @@
+Files: po/en@shaw.po
+  po/es.po
+  po/mai.po
+Copyright: The Gnome Foundation.
+License: LGPL-2+

@@ -1,0 +1,3 @@
+Files: icon-themes/sukapura*/*
+Copyright: Copyright (c) 2019-2020 Rizal Muttaqin <riz_17_oke@yahoo.co.id>
+License: MPL-2.0

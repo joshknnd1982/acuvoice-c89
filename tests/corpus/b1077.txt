@@ -1,0 +1,8 @@
+Files: dist/Carp/*
+Copyright:
+ Copyright (c) 1994-2013 Larry Wall
+ Copyright (c) 2011, 2012, 2013 Andrew Main (Zefram) <zefram@fysh.org>
+License: GPL-1+ or Artistic
+Comment:
+ This module is free software. It may be used, redistributed
+ and/or modified under the same terms as Perl itself.

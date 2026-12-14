@@ -1,0 +1,5 @@
+Files: src/testlib/3rdparty/callgrind_p.h
+       src/testlib/3rdparty/valgrind_p.h
+Copyright: 2003-2017 Josef Weidendorfer
+           2000-2017 Julian Seward
+License: Hybrid-BSD

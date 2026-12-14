@@ -1,0 +1,6 @@
+Files: examples/widgets/tools/regularexpression/regularexpressiondialog.cpp
+       examples/widgets/tools/regularexpression/regularexpressiondialog.h
+Copyright: 2016 Klarälvdalens Datakonsult AB, a KDAB Group company
+           2016 Samuel Gaist <samuel.gaist@edeltech.ch>
+           2016 The Qt Company Ltd.
+License: BSD-3-clause

@@ -1,0 +1,17 @@
+Files: tests/auto/qml/qqmlstatemachine/data/cppsignal.qml
+       tests/auto/qml/qqmlstatemachine/tst_qqmlstatemachine.cpp
+       tests/auto/qmltest/statemachine/tst_anonymousstate.qml
+       tests/auto/qmltest/statemachine/tst_enumguard.qml
+       tests/auto/qmltest/statemachine/tst_guardcondition.qml
+       tests/auto/qmltest/statemachine/tst_historystate.qml
+       tests/auto/qmltest/statemachine/tst_initialstate.qml
+       tests/auto/qmltest/statemachine/tst_nestedinitialstates.qml
+       tests/auto/qmltest/statemachine/tst_nestedstatemachine.qml
+       tests/auto/qmltest/statemachine/tst_parallelmachine.qml
+       tests/auto/qmltest/statemachine/tst_signaltransition.qml
+       tests/auto/qmltest/statemachine/tst_trafficlight.qml
+       tests/auto/qmltest/statemachine/tst_triggeredArguments1.qml
+       tests/auto/qmltest/statemachine/tst_triggeredArguments2.qml
+Copyright: 2016-2017 Ford Motor Company
+           2017      The Qt Company
+License: GPL-3 with Qt-1.0 exception

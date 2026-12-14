@@ -1,0 +1,9 @@
+Files:
+ libs/utility/include/boost/utility/detail/result_of_iterate.hpp
+ libs/utility/include/boost/utility/detail/result_of_variadic.hpp
+Copyright:
+ 2008-2012 Daniel Walker
+ 2004 Douglas Gregor
+ 2008-2012 Eric Niebler
+ 2008-2012 Michel Morin
+License: BSL-1.0

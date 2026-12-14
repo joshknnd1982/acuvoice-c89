@@ -1,0 +1,6 @@
+Files:
+ libs/geometry/test/strategies/matrix_transformer.cpp
+Copyright:
+ 1995-2010 Geodan
+ 2019 Tinko Bartels
+License: BSL-1.0

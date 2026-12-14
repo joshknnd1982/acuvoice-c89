@@ -1,0 +1,5 @@
+Files: autogen.sh dirmngr/dirmngr-client-w32info.rc
+ dirmngr/dirmngr_ldap-w32info.rc dirmngr/dirmngr-w32info.rc
+ g10/gpgv-w32info.rc
+Copyright: 2003, 2013-2014, 2017, 2018, 2022-2024 g10 Code GmbH
+License: permissive

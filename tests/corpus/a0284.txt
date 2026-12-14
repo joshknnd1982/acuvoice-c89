@@ -1,0 +1,5 @@
+Files: locate/locate.1
+  locate/locatedb.5
+  locate/updatedb.1
+Copyright: Copyright (co 1994-2022, Free Software Foundation, Inc.
+License: GPL-3+

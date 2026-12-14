@@ -1,0 +1,11 @@
+Files: modules/pam_mkhomedir/mkhomedir_helper.c
+       modules/pam_mkhomedir/pam_mkhomedir.c
+       modules/pam_issue/pam_issue.c
+Copyright:
+ Copyright (c) Red Hat, Inc. 2009
+ Copyright 1999 by Ben Collins <bcollins@debian.org>
+License: LGPL-2+
+ Released under the GNU LGPL version 2 or later
+Comment:
+ On Debian GNU/Linux systems, the complete text of the GNU Lesser General
+ Public License version 2 can be found in `/usr/share/common-licenses/LGPL-2'.

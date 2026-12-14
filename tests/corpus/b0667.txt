@@ -1,0 +1,12 @@
+Files: ext/celt/gstcelt.c
+ ext/celt/gstceltdec.h
+ ext/celt/gstceltenc.c
+ ext/celt/gstceltenc.h
+ ext/opus/gstopus.c
+ ext/opus/gstopusdec.h
+ ext/opus/gstopusenc.h
+ ext/opus/gstopusheader.h
+ ext/opus/gstopusparse.h
+Copyright: <1999> Erik Walthinsen <omega@cse.ogi.edu>
+  <2008> Sebastian Dröge <sebastian.droege@collabora.co.uk>
+License: LGPL-2+

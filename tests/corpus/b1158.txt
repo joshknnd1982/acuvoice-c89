@@ -1,0 +1,4 @@
+Files: gme/Spc*
+Copyright: 2002 Brad Martin
+           2003-2009 Shay Green <gblargg@gmail.com>
+License: LGPL-2.1+

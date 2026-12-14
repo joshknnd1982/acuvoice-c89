@@ -1,0 +1,3 @@
+# Instructions before which the generator emits av_probe(address).
+# Probes only read the emulated state; they never change it.
+100211c4  # sound stage loop head (next phonetic token at [esp+0x18], EBX = output buffer, EBP = bytes so far)

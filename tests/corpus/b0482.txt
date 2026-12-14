@@ -1,0 +1,5 @@
+Files: src/gui/text/qharfbuzzng.cpp
+       src/gui/text/qharfbuzzng_p.h
+Copyright: 2013 Konstantin Ritt <ritt.ks@gmail.com>
+           2016-2019 The Qt Company Ltd.
+License: LGPL-3 or GPL-2

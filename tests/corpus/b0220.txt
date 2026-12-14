@@ -1,0 +1,8 @@
+Files:
+ libs/spirit/include/boost/spirit/home/classic/dynamic/if.hpp
+ libs/spirit/include/boost/spirit/home/classic/dynamic.hpp
+Copyright:
+ 2002-2003 Joel de Guzman
+ 2002 Juan Carlos Arevalo-Baeza
+ 2002-2003 Martin Wille
+License: BSL-1.0

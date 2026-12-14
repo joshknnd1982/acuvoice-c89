@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Comment:
+  This is the Debian GNU/Linux prepackaged version of GNU tar.
+  GNU tar, heavily based on John Gilmore's public domain version of tar,
+  was originally written by Graham Todd.
+  It is now maintained by Sergey Poznyakoff.
+ .
+  This package is maintained for Debian by Janos Lenart <ocsi@debian.org>.
+Upstream-Contact: bug-tar@gnu.org
+Source:
+  ftp://ftp.gnu.org/gnu/tar/
+  https://git.savannah.gnu.org/cgit/tar.git

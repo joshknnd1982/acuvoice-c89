@@ -1,0 +1,3 @@
+Files: docs/examples/crawler.c
+Copyright: 2018-2022, Jeroen Ooms <jeroenooms@gmail.com>
+License: curl

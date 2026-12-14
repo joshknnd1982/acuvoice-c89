@@ -1,0 +1,5 @@
+Files:
+ libs/intrusive/test/bounded_pointer.hpp
+Copyright:
+ 2014 Matei David
+License: BSL-1.0

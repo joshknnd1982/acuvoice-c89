@@ -1,0 +1,3 @@
+Files: extensions/libxt_TOS.c
+Copyright: 2007, CC Computer Consultants GmbH
+License: GPL-2

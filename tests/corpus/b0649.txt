@@ -1,0 +1,6 @@
+Files:
+ libs/math/doc/sf/bessel_prime.qbk
+Copyright:
+ 2013 Anton Bikineev
+ 2013 John Maddock
+License: BSL-1.0

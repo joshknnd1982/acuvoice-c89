@@ -1,0 +1,4 @@
+Files: debian/*
+Copyright: 2009-2014, Erik de Castro Lopo <erikd@mega-nerd.com>
+ 2017-2021, IOhannes m zmölnig <umlaeute@debian.org>
+License: BSD-2-clause

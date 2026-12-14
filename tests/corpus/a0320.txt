@@ -1,0 +1,1 @@
+Upstream Author: Guido van Rossum <guido@cwi.nl> and others.

@@ -1,0 +1,5 @@
+Files: src/3rdparty/masm/assembler/ARMv7Assembler.h
+       src/3rdparty/masm/assembler/MacroAssemblerARMv7.h
+Copyright: 2009-2013 Apple Inc.
+           2010 University of Szeged
+License: BSD-2-clause

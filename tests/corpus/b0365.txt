@@ -1,0 +1,3 @@
+Files: t/test-lib.sh
+Copyright: © 2005, Junio C Hamano
+License: GPL-2+

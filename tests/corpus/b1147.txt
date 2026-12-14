@@ -1,0 +1,24 @@
+Files: examples/network/multistreamclient/chatconsumer.cpp
+       examples/network/multistreamclient/chatconsumer.h
+       examples/network/multistreamclient/client.cpp
+       examples/network/multistreamclient/client.h
+       examples/network/multistreamclient/consumer.h
+       examples/network/multistreamclient/main.cpp
+       examples/network/multistreamclient/movieconsumer.cpp
+       examples/network/multistreamclient/movieconsumer.h
+       examples/network/multistreamclient/timeconsumer.cpp
+       examples/network/multistreamclient/timeconsumer.h
+       examples/network/multistreamserver/chatprovider.cpp
+       examples/network/multistreamserver/chatprovider.h
+       examples/network/multistreamserver/main.cpp
+       examples/network/multistreamserver/movieprovider.cpp
+       examples/network/multistreamserver/movieprovider.h
+       examples/network/multistreamserver/provider.h
+       examples/network/multistreamserver/server.cpp
+       examples/network/multistreamserver/server.h
+       examples/network/multistreamserver/timeprovider.cpp
+       examples/network/multistreamserver/timeprovider.h
+       examples/network/shared/sctpchannels.h
+       src/network/doc/snippets/code/src_network_socket_qsctpsocket.cpp
+Copyright: 2015-2016 Alex Trotsenko <alex1973tr@gmail.com>
+License: BSD-3-clause

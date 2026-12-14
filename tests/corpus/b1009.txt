@@ -1,0 +1,10 @@
+Files:
+ libs/core/doc/ref.qbk
+Copyright:
+ 2002 Aleksey Gurtovoy
+ 2002 David Abrahams
+ 2003-2004 Douglas Gregor
+ 2014 Glen Joseph Fernandes
+ 2001-2002, 2006 Peter Dimov
+ 2009 Ronald Garcia
+License: BSL-1.0

@@ -1,0 +1,4 @@
+Files: ext/mimic/gstmimenc.c
+Copyright: 2005, INdT
+  2009, Collabora Ltd
+License: LGPL-2+

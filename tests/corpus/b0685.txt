@@ -1,0 +1,4 @@
+Files: tests/openconnect-dtls12.c tests/system-override-invalid.sh
+ tests/system-override-sig-hash.sh tests/cert-tests/x509-duplicate-ext.sh
+License: GPLv3+
+Copyright: 2019 Nikos Mavrogiannopoulos

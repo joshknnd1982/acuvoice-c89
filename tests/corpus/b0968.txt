@@ -1,0 +1,7 @@
+Files: gst-libs/gst/codecparsers/parserutils.c
+ tests/check/libs/h264parser.c
+ tests/check/libs/mpegvideoparser.c
+Copyright: <2011> Collabora Ltd
+  <2011> Intel Corporation
+  <2011> Thibault Saunier <thibault.saunier@collabora.com>
+License: LGPL-2+

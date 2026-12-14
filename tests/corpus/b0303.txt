@@ -1,0 +1,4 @@
+Files: common/library.h
+ common/message.h
+Copyright: 2011, Collabora Ltd
+License: BSD-3-clause

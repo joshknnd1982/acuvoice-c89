@@ -1,0 +1,6 @@
+Files: gst/gaudieffects/gstplugin.c
+ gst/gaudieffects/gstplugin.h
+Copyright: 2005, Ronald S. Bultje <rbultje@ronald.bitfreak.net>
+  2005, Thomas Vander Stichele <thomas@apestaart.org>
+  2010, Luis de Bethencourt <luis@debethencourt.com>
+License: MIT/X11 (BSD like) LGPL-2+

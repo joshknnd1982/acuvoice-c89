@@ -1,0 +1,8 @@
+Files:
+ libs/numeric/ublas/include/boost/numeric/ublas/vector.hpp
+Copyright:
+ 2014 Athanasios Iliopoulos
+ 2000-2010 David Bellot
+ 2000-2010 Joerg Walter
+ 2000-2010 Mathias Koch
+License: BSL-1.0

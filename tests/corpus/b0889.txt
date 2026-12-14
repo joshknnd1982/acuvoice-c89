@@ -1,0 +1,6 @@
+Files:
+ libs/algorithm/minmax/*
+Copyright:
+ Hervé Brönnimann
+ Marshall Clow
+License: BSL-1.0

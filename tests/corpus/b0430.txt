@@ -1,0 +1,9 @@
+Files:
+ libs/geometry/*
+Copyright:
+ Adam Wulkiewicz
+ Barend Gehrels
+ Bruno Lalande
+ Mateusz Loskot
+ Menelaos Karavelas
+License: BSL-1.0

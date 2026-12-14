@@ -1,0 +1,4 @@
+Files: src/corelib/text/qregularexpression.h
+Copyright: 2020 Giuseppe D'Angelo <dangelog@gmail.com>
+           2020 Klarälvdalens Datakonsult AB, a KDAB Group company
+License: LGPL-3 or GPL-2

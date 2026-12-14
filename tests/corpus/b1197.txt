@@ -1,0 +1,3 @@
+Files: ext/hash/sha3/*/brg_endian.h
+Copyright: 1998-2008, Brian Gladman
+License: BSD-3-clause

@@ -1,0 +1,7 @@
+Files: debian/missing-sources/ffmpeg-web/src/less/style.less
+Copyright: 2014, Barbara Lepage <db0company@gmail.com>
+License: Expat
+Comment:
+ This is the source of doc/style.min.css.
+ It was obtained from the FFmpeg web repository:
+ <https://github.com/FFmpeg/web>

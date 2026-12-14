@@ -1,0 +1,4 @@
+Files: tests/check/libs/bitreader.c
+ tests/check/libs/bytereader.c
+Copyright: <2008> Sebastian Dröge <sebastian.droege@collabora.co.uk>
+License: LGPL-2+

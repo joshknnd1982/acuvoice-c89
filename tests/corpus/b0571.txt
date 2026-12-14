@@ -1,0 +1,7 @@
+Files:
+ libs/any/include/boost/any.hpp
+ libs/any/test/any_test.cpp
+Copyright:
+ 2013-2022 Antony Polukhin
+ 2000-2002 Kevlin Henney
+License: BSL-1.0

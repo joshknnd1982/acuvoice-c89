@@ -1,0 +1,4 @@
+Files: sys/dvb/camconditionalaccess.c
+ sys/dvb/camconditionalaccess.h
+Copyright: 2007, Alessandro Decina
+License: GPL-2+

@@ -1,0 +1,2 @@
+Thanks to the many outside volunteers who have worked under Guido's
+direction to make these releases possible.

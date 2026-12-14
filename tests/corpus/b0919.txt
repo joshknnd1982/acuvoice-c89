@@ -1,0 +1,10 @@
+Files:
+ libs/gil/example/morphology.cpp
+ libs/gil/example/rasterizer_ellipse.cpp
+ libs/gil/include/boost/gil/extension/rasterization/ellipse.hpp
+ libs/gil/include/boost/gil/image_processing/morphology.hpp
+ libs/gil/test/extension/rasterization/ellipse.cpp
+ libs/gil/test/core/image_processing/morphology.cpp
+Copyright:
+ 2021 Prathamesh Tagore
+License: BSL-1.0

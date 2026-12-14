@@ -1,0 +1,4 @@
+Files:
+ glib/win_iconv.c
+Copyright: none
+License: Iconv-PD

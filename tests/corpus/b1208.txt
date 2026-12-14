@@ -1,0 +1,4 @@
+Files: tarballs/*rhino*
+Copyright: Copyright (C) 1997-2000 Netscape Communications Corporation
+           Copyright (C) 2000 See Beyond Communications Corporation
+License: MPL-1.1 or GPL-2 or LGPL-2

@@ -1,0 +1,4 @@
+Files: docs/libcurl/opts/CURLOPT_PREREQDATA.3
+ docs/libcurl/opts/CURLOPT_PREREQFUNCTION.3
+Copyright: 2022, Max Dymond, <max.dymond@microsoft.com>, et al.
+License: curl

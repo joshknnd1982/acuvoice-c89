@@ -1,0 +1,4 @@
+Files: extensions/libxt_conntrack.c
+Copyright: 2001, Marc Boucher (marc@mbsi.ca).
+           2007-2008, CC Computer Consultants GmbH
+License: GPL-2

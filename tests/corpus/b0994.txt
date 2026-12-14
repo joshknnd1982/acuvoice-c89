@@ -1,0 +1,3 @@
+Files: libs/xpdf/*
+Copyright: Copyright (C) 1996-2022 Glyph & Cog, LLC.
+License: GPL-2+

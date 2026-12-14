@@ -1,0 +1,8 @@
+Files:
+ libs/lambda/test/bind_tests_advanced.cpp
+ libs/phoenix/test/bll_compatibility/bind_tests_advanced.cpp
+Copyright:
+ 2000-2003 Gary Powell
+ 2000-2003 Jaakko Järvi
+ 2010 Steven Watanabe
+License: BSL-1.0

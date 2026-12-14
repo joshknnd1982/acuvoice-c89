@@ -1,0 +1,6 @@
+Files:
+ libs/type_traits/include/boost/type_traits/is_abstract.hpp
+Copyright:
+ 2002 Rani Sharoni
+ 2002 Robert Ramey
+License: BSL-1.0

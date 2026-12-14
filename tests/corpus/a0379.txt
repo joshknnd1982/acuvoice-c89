@@ -1,0 +1,2 @@
+This package was debianized by Aurelien Jarno <aurel32@debian.org> on
+Sat, 17 Apr 2004 21:09:27 +0200.

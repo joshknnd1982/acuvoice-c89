@@ -1,0 +1,4 @@
+Files: ext/gsettings/gstswitchsink.h
+Copyright: 2005, Ronald S. Bultje <rbultje@ronald.bitfreak.net>
+  2007, Jan Schmidt <thaytan@mad.scientist.com>
+License: LGPL-2+

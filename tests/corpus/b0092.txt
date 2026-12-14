@@ -1,0 +1,25 @@
+Files:
+ glib/gnulib/gl_cv_cc_double_expbit0/meson.build
+ glib/gnulib/gl_cv_func_frexp_works/meson.build
+ glib/gnulib/gl_cv_func_frexpl_works/meson.build
+ glib/gnulib/gl_cv_func_ldexpl_works/meson.build
+ glib/gnulib/gl_cv_func_printf_directive_a/meson.build
+ glib/gnulib/gl_cv_func_printf_directive_f/meson.build
+ glib/gnulib/gl_cv_func_printf_directive_ls/meson.build
+ glib/gnulib/gl_cv_func_printf_enomem/meson.build
+ glib/gnulib/gl_cv_func_printf_flag_grouping/meson.build
+ glib/gnulib/gl_cv_func_printf_flag_leftadjust/meson.build
+ glib/gnulib/gl_cv_func_printf_flag_zero/meson.build
+ glib/gnulib/gl_cv_func_printf_infinite/meson.build
+ glib/gnulib/gl_cv_func_printf_infinite_long_double/meson.build
+ glib/gnulib/gl_cv_func_printf_long_double/meson.build
+ glib/gnulib/gl_cv_func_printf_precision/meson.build
+ glib/gnulib/gl_cv_long_double_equals_double/meson.build
+ glib/gnulib/gl_extern_inline/meson.build
+ glib/libcharset/codeset.m4
+ glib/libcharset/glibc21.m4
+Copyright:
+ 2000-2018 Free Software Foundation, Inc
+ gnulib contributors
+ libcharset contributors
+License: FSFULLR

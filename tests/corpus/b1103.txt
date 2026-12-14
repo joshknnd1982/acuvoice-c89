@@ -1,0 +1,15 @@
+Files:
+ libs/algorithm/example/is_palindrome_example.cpp
+ libs/algorithm/example/apply_permutation_example.cpp
+ libs/algorithm/example/is_partitioned_until_example.cpp
+ libs/algorithm/doc/apply_permutation.qbk
+ libs/algorithm/doc/is_palindrome.qbk
+ libs/algorithm/doc/is_partitioned_until.qbk
+ libs/algorithm/include/boost/algorithm/apply_permutation.hpp
+ libs/algorithm/include/boost/algorithm/is_partitioned_until.hpp
+ libs/algorithm/include/boost/algorithm/is_palindrome.hpp
+ libs/algorithm/test/is_palindrome_test.cpp
+ libs/algorithm/test/apply_permutation_test.cpp
+Copyright:
+ 2016-2017 Alexander Zaitsev
+License: BSL-1.0

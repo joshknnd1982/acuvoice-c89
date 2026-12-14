@@ -1,0 +1,10 @@
+Files: tests/auto/corelib/io/qlockfile/qlockfiletesthelper/qlockfile_test_helper.cpp
+       tests/auto/corelib/io/qlockfile/tst_qlockfile.cpp
+       tests/auto/corelib/io/qsavefile/tst_qsavefile.cpp
+       tests/auto/corelib/mimetypes/qmimedatabase/test.qml
+       tests/auto/corelib/tools/qcommandlineparser/testhelper/qcommandlineparser_test_helper.cpp
+       tests/auto/corelib/tools/qcommandlineparser/tst_qcommandlineparser.cpp
+       tests/benchmarks/corelib/io/qtextstream/main.cpp
+       tests/benchmarks/corelib/thread/qthreadpool/tst_qthreadpool.cpp
+Copyright: 2012-2014 David Faure <faure@kde.org>
+License: GPL-3 with Qt-1.0 exception

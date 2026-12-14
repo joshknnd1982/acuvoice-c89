@@ -1,0 +1,7 @@
+Files:
+ libs/numeric/ublas/include/boost/numeric/ublas/banded.hpp
+Copyright:
+ 2000-2013 Athanasios Iliopoulos
+ 2000-2013 Joerg Walter
+ 2000-2013 Mathias Koch
+License: BSL-1.0

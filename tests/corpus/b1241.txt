@@ -1,0 +1,3 @@
+Files: tests/opus_encode_regressions.c
+Copyright: 2016, Mark Harris, Jean-Marc Valin
+License: BSD-2-clause

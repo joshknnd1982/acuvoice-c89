@@ -1,0 +1,3 @@
+Files: tarballs/dtoa*
+Copyright: Copyright (c) 1991, 2000, 2001 by Lucent Technologies.
+License: Expat

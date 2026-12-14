@@ -1,0 +1,3 @@
+Files: tests/check/elements/fdsrc.c
+Copyright: <2005> Jan Schmidt <thaytan at mad dot scientist dot com>
+License: LGPL-2+

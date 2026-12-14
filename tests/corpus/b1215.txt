@@ -1,0 +1,9 @@
+Files: gst/pnm/gstpnm.c
+ gst/pnm/gstpnmdec.c
+ gst/pnm/gstpnmdec.h
+ gst/pnm/gstpnmenc.c
+ gst/pnm/gstpnmenc.h
+ gst/pnm/gstpnmutils.c
+ gst/pnm/gstpnmutils.h
+Copyright: 2009, Lutz Mueller <lutz@users.sourceforge.net>
+License: LGPL-2+

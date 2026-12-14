@@ -1,0 +1,4 @@
+Files: debian/po/ru.po
+Copyright: 2006, 2007 Yuri Kozlov <kozlov.y@gmail.com>
+           2009, 2014, 2018 Yuri Kozlov <yuray@komyakino.ru>
+License: GPL-2

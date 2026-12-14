@@ -1,0 +1,4 @@
+Files: ext/fileinfo/libmagic/*
+Copyright: 1985-1995 Ian F. Darwin
+	   1994-2009 Christos Zoulas <christos@zoulas.com>
+License: BSD-2-clause-libmagic

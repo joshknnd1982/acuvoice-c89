@@ -1,0 +1,5 @@
+Files:
+ libs/config/*
+Copyright:
+ John Maddock
+License: BSL-1.0

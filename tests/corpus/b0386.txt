@@ -1,0 +1,4 @@
+Files: src/corelib/io/qfileselector.cpp
+Copyright: 2013 BlackBerry Limited (formerly Research In Motion)
+           2016 Intel Corporation
+License: LGPL-3 or GPL-2

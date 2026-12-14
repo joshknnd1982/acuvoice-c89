@@ -1,0 +1,7 @@
+Files:
+ libs/pfr/include/boost/pfr/detail/tie_from_structure_tuple.hpp
+ libs/pfr/test/run/destructuring_tie.cpp
+Copyright:
+ 2018 Adam Butcher
+ 2018-2022 Antony Polukhin
+License: BSL-1.0

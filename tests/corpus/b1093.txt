@@ -1,0 +1,3 @@
+Files: utils/libv4l2util/libv4l2util.h
+Copyright: 2006, 2009, Hans Verkuil <hverkuil-cisco@xs4all.nl>
+License: LGPL-2.1+

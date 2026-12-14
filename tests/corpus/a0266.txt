@@ -1,0 +1,8 @@
+Files:
+ tools/build/src/util/print.jam
+ tools/build/src/tools/doxygen.jam
+Copyright:
+ 2003-2004 Douglas Gregor
+ 2002-2003, 2005-2006 Rene Rivera
+ 2002-2005 Vladimir Prus
+License: BSL-1.0

@@ -1,0 +1,7 @@
+Files:
+ libs/nowide/.azure-pipelines.yml
+Copyright:
+ 2020-2021 Alexander Grund
+ 2019 Mateusz Loskot
+ 2015-2019 Rene Rivera
+License: BSL-1.0

@@ -1,0 +1,4 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: iptables
+Upstream-Contact: Netfilter Developer List <netfilter@vger.kernel.org>
+Source: https://www.netfilter.org/

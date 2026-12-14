@@ -1,0 +1,5 @@
+Files:
+ gobject/tests/closure-refcount.c
+Copyright:
+ 2005 Imendio AB
+License: Janik-permissive and old-glib-tests

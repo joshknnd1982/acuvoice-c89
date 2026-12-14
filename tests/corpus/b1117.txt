@@ -1,0 +1,9 @@
+Files:
+ glib/gio/xdgmime/xdgmime*
+Comment:
+ Unused in this particular package, see comment in glib/* entry above.
+Copyright:
+ 2003-2004 Jonathan Blandford
+ 2004-2005 Matthias Clasen
+ 2003-2008 Red Hat, Inc
+License: AFL-2.0 or LGPL-2.1+

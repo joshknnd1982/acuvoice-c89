@@ -1,0 +1,6 @@
+Files:
+ libs/serialization/include/boost/serialization/strong_typedef.hpp
+Copyright:
+ 2016 Ashish Sadanandan
+ 2002 Robert Ramey
+License: BSL-1.0

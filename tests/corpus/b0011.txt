@@ -1,0 +1,1 @@
+Pause \pau=1000\ after a long pause \pau=0\ none.

@@ -1,0 +1,6 @@
+Files:
+ libs/locale/*
+Copyright:
+ Alexander Grund
+ Artyom Beilis
+License: BSL-1.0

@@ -1,0 +1,7 @@
+build/
+build-*/
+data/*
+!data/README.md
+nvda/build/
+nvda/test/build/
+nvda/*.nvda-addon

@@ -1,0 +1,5 @@
+Files: src/chains.c
+Copyright: 1998 Manish Singh <yosh@gimp.org>
+           2000 Stefan Westerfeld <stefan@space.twc.de>
+           2004 Tom Zoerner
+License: LGPL-2+

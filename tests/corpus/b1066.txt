@@ -1,0 +1,5 @@
+Files: src/corelib/doc/snippets/qmetaobject-revision/main.cpp
+       src/corelib/doc/snippets/qmetaobject-revision/window.cpp
+       src/corelib/doc/snippets/qmetaobject-revision/window.h
+Copyright: 2016 BlackBerry Limited (formerly Research In Motion)
+License: BSD-3-clause

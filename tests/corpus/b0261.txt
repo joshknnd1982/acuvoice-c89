@@ -1,0 +1,5 @@
+All languages:
+libgcc1, libgcc2, libgcc4       GCC intrinsics (platform-dependent)
+gcc-14-base                    Base files common to all compilers
+gcc-14-soft-float              Software floating point (ARM only)
+gcc-14-source                  The sources with patches

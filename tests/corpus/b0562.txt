@@ -1,0 +1,14 @@
+Files: src/network/kernel/qdnslookup.cpp
+       src/network/kernel/qdnslookup.h
+       src/network/kernel/qdnslookup_p.h
+       src/network/kernel/qdnslookup_unix.cpp
+       src/network/kernel/qdnslookup_win.cpp
+       src/network/ssl/qasn1element.cpp
+       src/network/ssl/qasn1element_p.h
+       src/network/ssl/qsslkey_mac.cpp
+       src/network/ssl/qsslkey_qt.cpp
+       src/network/ssl/qsslsocket_mac.cpp
+       src/network/ssl/qsslsocket_mac_p.h
+       src/network/ssl/qsslsocket_qt.cpp
+Copyright: 2012-2014 Jeremy Lainé <jeremy.laine@m4x.org>
+License: LGPL-3 or GPL-2

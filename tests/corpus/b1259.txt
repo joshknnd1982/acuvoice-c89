@@ -1,0 +1,9 @@
+Files:
+ libs/math/example/skew_normal_example.cpp
+ libs/math/example/owens_t_example.cpp
+ libs/math/include/boost/math/special_functions/owens_t.hpp
+ libs/math/include/boost/math/distributions/skew_normal.hpp
+ libs/math/test/owens_t_T7.hpp
+Copyright:
+ 2012 Benjamin Sobotta
+License: BSL-1.0

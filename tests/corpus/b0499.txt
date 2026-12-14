@@ -1,0 +1,5 @@
+Files: debian/*
+Copyright: 2015-2021 James Cowgill <jcowgill@debian.org>
+           2022-2024 Andrea Pappacoda <andrea@pappacoda.it>
+           2023      Philippe Coval <rzr@users.sf.net>
+License: Apache-2.0 or GPL-2+

@@ -1,0 +1,7 @@
+Files:
+ libs/range/*
+Copyright:
+ Nathan Ridge
+ Neil Groves
+ Thorsten Ottosen
+License: BSL-1.0

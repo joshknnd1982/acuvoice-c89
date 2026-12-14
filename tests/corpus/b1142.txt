@@ -1,0 +1,7 @@
+Files:
+ libs/spirit/classic/test/bug_fixes.cpp
+Copyright:
+ 2003 Giovanni Bajo
+ 2003 Joel de Guzman
+ 2003 Vaclav Vesely
+License: BSL-1.0

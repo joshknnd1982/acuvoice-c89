@@ -1,0 +1,4 @@
+Files: libexif/apple/*.c
+       libexif/apple/*.h
+Copyright: 2018 zhanwang-sky <zhanwang_sky@163.com>
+License: LGPL-2+

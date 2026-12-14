@@ -1,0 +1,5 @@
+Files: sys/osxvideo/osxvideosrc.c
+Copyright: 2007, Ali Sabil <ali.sabil@tandberg.com>
+  2007, Ole Andr? Vadla Ravnås <ole.andre.ravnas@tandberg.com>
+  2008, Barracuda Networks <justin@affinix.com>
+License: LGPL-2+

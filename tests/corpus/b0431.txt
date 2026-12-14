@@ -1,0 +1,15 @@
+Files:
+  libavfilter/af_hdcd.c
+  libavcodec/speexdata.h
+  libavcodec/speexdec.c
+Copyright:
+  2010, Chris Moeller
+  2002-2008, Xiph.org Foundation
+  2002-2008, Jean-Marc Valin
+  2005-2007, Analog Devices Inc.
+  2005-2008, Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+  1993,2002,2006, David Rowe
+  2003, EpicGames
+  1992-1994, Jutta Degener
+  1992-1994, Carsten Bormann
+License: BSD-3-clause

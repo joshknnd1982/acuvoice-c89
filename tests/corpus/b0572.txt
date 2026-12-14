@@ -1,0 +1,6 @@
+Files:
+ libs/beast/include/boost/beast/core/detail/static_const.hpp
+Copyright:
+ 2013-2019 Eric Niebler
+ 2016-2019 Vinnie Falco
+License: BSL-1.0

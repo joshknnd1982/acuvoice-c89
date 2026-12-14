@@ -1,0 +1,3 @@
+Files: tests/auto/network/ssl/qssldiffiehellmanparameters/tst_qssldiffiehellmanparameters.cpp
+Copyright: 2015 Mikkel Krautz <mikkel@krautz.dk>
+License: GPL-3 with Qt-1.0 exception

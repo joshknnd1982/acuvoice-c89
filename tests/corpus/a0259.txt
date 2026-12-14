@@ -1,0 +1,10 @@
+Files: spa/plugins/bluez5/*
+Copyright: 2004-2010 Marcel Holtmann
+           2006-2010 Nokia Corporation
+           2016-2017 Arkadiusz Bokowy
+           2018-2022 Wim Taymans
+           2018-2022 Collabora Ltd.
+           2018 Pali Rohár
+           2021-2022 Pauli Virtanen
+           2013 Julien Pommier
+License: Expat and LGPL-2.1+

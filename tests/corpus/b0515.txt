@@ -1,0 +1,4 @@
+Files: testdata/paper-100k.pdf
+Copyright: Federico Comoglio,
+ Renato Paro
+License: CC-BY-4.0

@@ -1,0 +1,39 @@
+Files:
+ libs/scope_exit/example/try_catch_seq.cpp
+ libs/scope_exit/example/scope_guard.cpp
+ libs/scope_exit/example/try_catch.cpp
+ libs/scope_exit/example/world_cxx11_lambda.cpp
+ libs/scope_exit/example/Jamfile.v2
+ libs/scope_exit/example/scope_guard_seq.cpp
+ libs/scope_exit/doc/scope_exit.qbk
+ libs/scope_exit/doc/Jamfile.v2
+ libs/scope_exit/include/boost/scope_exit.hpp
+ libs/scope_exit/test/native_tu_test.cpp
+ libs/scope_exit/test/world_checkpoint_seq.cpp
+ libs/scope_exit/test/same_line.cpp
+ libs/scope_exit/test/world_void_nova.cpp
+ libs/scope_exit/test/world_void.cpp
+ libs/scope_exit/test/native_tpl.cpp
+ libs/scope_exit/test/world_checkpoint.cpp
+ libs/scope_exit/test/same_line_seq.cpp
+ libs/scope_exit/test/world_this_seq.cpp
+ libs/scope_exit/test/native_this.cpp
+ libs/scope_exit/test/native.cpp
+ libs/scope_exit/test/world_checkpoint_all.cpp
+ libs/scope_exit/test/Jamfile.v2
+ libs/scope_exit/test/world_tpl.cpp
+ libs/scope_exit/test/native_cv_error.cpp
+ libs/scope_exit/test/native_tu2.cpp
+ libs/scope_exit/test/world.cpp
+ libs/scope_exit/test/world_seq.cpp
+ libs/scope_exit/test/native_this_tpl.cpp
+ libs/scope_exit/test/world_checkpoint_all_seq.cpp
+ libs/scope_exit/test/native_tu1.cpp
+ libs/scope_exit/test/tu_test.hpp
+ libs/scope_exit/test/world_this.cpp
+ libs/scope_exit/test/world_tpl_seq.cpp
+ libs/scope_exit/test/native_const_error.cpp
+Copyright:
+ 2006-2009, 2012 Alexander Nasonov
+ 2012 Lorenzo Caminiti
+License: BSL-1.0

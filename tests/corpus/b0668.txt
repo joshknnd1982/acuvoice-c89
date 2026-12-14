@@ -1,0 +1,8 @@
+Files: coders/tiff.c
+Copyright: 1992, John Cristy
+           1999-2019, ImageMagick Studio LLC
+License: ImageMagick
+Comment: Use a few libraries for delegate
+ * use libtiff under BSD-2 like
+ * use libjbig delegate under GPL-2+
+ * use libopenjpeg8 under BDS-3 like

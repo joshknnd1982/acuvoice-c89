@@ -1,0 +1,7 @@
+Files:
+ tools/build/src/tools/dmc.jam
+Copyright:
+ 2004 Aleksey Gurtovoy
+ 2006 Arjan Knepper
+ 2003 Christof Meerwald
+License: BSL-1.0

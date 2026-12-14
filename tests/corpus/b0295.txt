@@ -1,0 +1,4 @@
+Files: extensions/libxt_DSCP.c
+Copyright: 2000-2002, Matthew G. Marsh <mgm@paktronix.com>
+                      Harald Welte <laforge@gnumonks.org>
+License: GPL-2

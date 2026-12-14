@@ -1,0 +1,16 @@
+Files:
+ doc/dbus-test-tool.1.xml.in
+ tools/dbus-cleanup-sockets.c
+ tools/dbus-monitor.c
+ tools/dbus-send.c
+ tools/dbus-print-message.?
+ tools/dbus-uuidgen.c
+ tools/test-tool.c
+ tools/tool-common.?
+Copyright:
+ © 2002 Michael Meeks
+ © 2003-2006 Red Hat, Inc.
+ © 2003 Philip Blundell
+ © 2011 Nokia Corporation
+ © 2014-2017 Collabora Ltd.
+License: GPL-2+

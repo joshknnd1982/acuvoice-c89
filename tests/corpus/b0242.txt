@@ -1,0 +1,12 @@
+Files:
+ tools/build/src/tools/gcc.jam
+Copyright:
+ 2007 Boris Gubenko
+ 2001 David Abrahams
+ 2006 Ilya Sokolov
+ 2021 Nikita Kniazev
+ 2005 Reece H. Dunn
+ 2002-2017 Rene Rivera
+ 2007 Roland Schwarz
+ 2002-2003 Vladimir Prus
+License: BSL-1.0

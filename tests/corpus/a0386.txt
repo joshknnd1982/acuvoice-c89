@@ -1,0 +1,7 @@
+Files:
+ libs/geometry/example/c09_custom_fusion_example.cpp
+ libs/geometry/test/geometries/boost_fusion.cpp
+Copyright:
+ 2011-2012 Akira Takahashi
+ 2011-2012 Barend Gehrels
+License: BSL-1.0

@@ -1,0 +1,6 @@
+Files:
+ libs/spirit/include/boost/spirit/home/classic/actor/ref_value_actor.hpp
+Copyright:
+ 2011 Bryce Lelbach
+ 2003 Jonathan de Halleux
+License: BSL-1.0

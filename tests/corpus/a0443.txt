@@ -1,0 +1,3 @@
+Files: saslauthd/auth_httpform.h
+Copyright: 2005 Pyx Engineering AG
+License: BSD-2-clause

@@ -1,0 +1,7 @@
+Files:
+ libs/fusion/include/boost/fusion/view/nview.hpp
+Copyright:
+ 2006 Dan Marsden
+ 2009 Hartmut Kaiser
+ 2001-2011 Joel de Guzman
+License: BSL-1.0

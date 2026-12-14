@@ -1,0 +1,18 @@
+Files:
+ libs/gil/test/extension/numeric/CMakeLists.txt
+ libs/gil/test/core/algorithm/CMakeLists.txt
+ libs/gil/test/core/algorithm/Jamfile
+ libs/gil/test/core/channel/CMakeLists.txt
+ libs/gil/test/core/channel/channel_numeric_operations.cpp
+ libs/gil/test/core/channel/Jamfile
+ libs/gil/test/core/pixel/CMakeLists.txt
+ libs/gil/test/core/pixel/pixel_numeric_operations.cpp
+ libs/gil/test/core/pixel/Jamfile
+ libs/gil/test/core/image_processing/convolve_rows.cpp
+ libs/gil/test/core/image_processing/convolve.cpp
+ libs/gil/test/core/image_processing/test_fixture.hpp
+ libs/gil/test/core/image_processing/convolve_cols.cpp
+Copyright:
+ 2017-2020 Mateusz Loskot
+ 2019-2021 Pranam Lashkari
+License: BSL-1.0

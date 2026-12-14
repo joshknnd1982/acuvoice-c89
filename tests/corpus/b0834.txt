@@ -1,0 +1,8 @@
+Files:
+ libs/geometry/include/boost/geometry/geometries/adapted/boost_array.hpp
+ libs/geometry/test/geometries/boost_array_as_point.cpp
+Copyright:
+ 2010 Alfredo Correa
+ 2010-2012 Barend Gehrels
+ 2020-2021 Oracle and/or its affiliates
+License: BSL-1.0

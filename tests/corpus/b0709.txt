@@ -1,0 +1,10 @@
+Files:
+ libs/spirit/include/boost/spirit/home/x3/support/numeric_utils/detail/extract_int.hpp
+ libs/spirit/include/boost/spirit/home/qi/numeric/detail/numeric_utils.hpp
+Copyright:
+ 2011 Christopher Jefferson
+ 2001-2011 Hartmut Kaiser
+ 2011 Jan Frederick Eick
+ 2001-2014 Joel de Guzman
+ 2006 Stephen Nutt
+License: BSL-1.0

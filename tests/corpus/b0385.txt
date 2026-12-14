@@ -1,0 +1,6 @@
+Files: lib/libv4lconvert/control/*
+Copyright: 2008-2010, Hans de Goede <hdegoede@redhat.com>
+ 2008, 2009, Sjoerd Piepenbrink <need4weed@gmail.com>
+ 2008, 2009, Radjnies Bhansingh <radjnies@gmail.com>
+ 2008, 2009, Elmar Kleijn <elmar_kleijn@hotmail.com>
+License: LGPL-2.1+

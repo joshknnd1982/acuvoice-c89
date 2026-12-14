@@ -1,0 +1,6 @@
+Files:
+ libs/pfr/include/boost/pfr/detail/core14_loophole.hpp
+Copyright:
+ 2017-2018 Alexandr Poltavsky
+ 2017-2022 Antony Polukhin
+License: BSL-1.0

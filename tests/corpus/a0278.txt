@@ -1,0 +1,7 @@
+Files:
+ libs/winapi/*
+Copyright:
+ Andrey Semashev
+ Peter Dimov
+ Vicente J. Botet Escriba
+License: BSL-1.0

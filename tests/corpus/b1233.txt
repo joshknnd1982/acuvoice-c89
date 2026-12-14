@@ -1,0 +1,8 @@
+Files: src/gallium/auxiliary/postprocess/pp_mlaa*
+Copyright: 2010 Jorge Jimenez (jorge@iryoku.com)
+	   2010 Belen Masia (bmasia@unizar.es)
+	   2010 Jose I. Echevarria (joseignacioechevarria@gmail.com)
+	   2010 Fernando Navarro (fernandn@microsoft.com)
+	   2010 Diego Gutierrez (diegog@unizar.es)
+	   2011 Lauri Kasanen (cand@gmx.com)
+License: MLAA

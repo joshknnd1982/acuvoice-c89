@@ -1,0 +1,6 @@
+Files: backends/apt/apt-job.cpp
+Copyright: 1999-2008, Daniel Burrows
+  2004, Michael Vogt <mvo@debian.org>
+  2011-2017, Daniel Nicoletti <dantti12@gmail.com>
+  2015-2022, Matthias Klumpp <matthias@tenstral.net>
+License: GPL-2+

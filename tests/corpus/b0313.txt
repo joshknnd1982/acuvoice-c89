@@ -1,0 +1,3 @@
+Files: contrib/xc3028-firmware/xc2028-types.h
+Copyright: 2006-2012, 2014-2016, 2019, Mauro Carvalho Chehab <mchehab@kernel+samsung.org>
+License: GPL-2

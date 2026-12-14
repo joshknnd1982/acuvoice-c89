@@ -1,0 +1,4 @@
+Files: include/linux/media-bus-format.h
+ include/linux/v4l2-mediabus.h
+Copyright: 2009, Guennadi Liakhovetski <g.liakhovetski@gmx.de>
+License: GPL-2

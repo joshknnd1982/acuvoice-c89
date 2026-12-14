@@ -1,0 +1,6 @@
+Files:
+ tools/build/src/engine/modules.h
+Copyright:
+ 2001-2004 David Abrahams
+ 2022 René Ferdinand Rivera Morell
+License: BSL-1.0

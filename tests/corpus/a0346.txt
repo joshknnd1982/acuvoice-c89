@@ -1,0 +1,12 @@
+Files: jccolor.c
+ jcsample.c
+ jddctmgr.c
+Copyright: 1991-1996, Thomas G. Lane.
+  1994-1996, Thomas G. Lane.
+  2009, Pierre Ossman <ossman@cendio.se> for Cendio AB
+  2009-2012, 2015, 2022, D. R. Commander
+  2010, 2015, 2022, D. R. Commander
+  2013, MIPS Technologies, Inc., California.
+  2014, MIPS Technologies, Inc., California.
+  2015, 2019, D. R. Commander
+License: BSD-BY-LC-NE

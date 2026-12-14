@@ -1,0 +1,4 @@
+Files: src/3rdparty/forkfd/*
+Copyright: 2016-2020 Intel Corporation
+           2015 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kdab.com
+License: Expat

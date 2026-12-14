@@ -1,0 +1,3 @@
+Files: debian/*
+Copyright: 2006, Thierry Reding <thierry@gilfi.de>
+License: GPL

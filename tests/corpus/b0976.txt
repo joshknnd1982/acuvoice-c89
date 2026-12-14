@@ -1,0 +1,3 @@
+Files: include/drm-uapi/lima_drm.h
+Copyright: 2017-2018 Qiang Yu <yuq825@gmail.com>
+License: GPL-2 or MIT

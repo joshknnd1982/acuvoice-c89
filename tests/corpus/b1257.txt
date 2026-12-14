@@ -1,0 +1,4 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: LAPACK — Linear Algebra PACKage
+Upstream-Contact: lapack@icl.utk.edu
+Source: http://www.netlib.org/lapack/

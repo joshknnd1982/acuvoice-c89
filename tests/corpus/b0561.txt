@@ -1,0 +1,6 @@
+Files:
+ libs/thread/build/has_atomic_flag_lockfree_test.cpp
+Copyright:
+ 2013 Petr Machata
+ 2013 Red Hat Inc
+License: BSL-1.0

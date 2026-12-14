@@ -1,0 +1,1 @@
+Normal speed. \spd=250\ Faster speech now. \spd=100\ Slow speech.

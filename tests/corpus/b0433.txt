@@ -1,0 +1,5 @@
+Files: simd/powerpc/jccolext-altivec.c
+ simd/powerpc/jcgryext-altivec.c
+Copyright: 2014, Jay Foad.
+  2014-2015, D. R. Commander
+License: Zlib

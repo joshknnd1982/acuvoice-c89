@@ -1,0 +1,18 @@
+Files: src/pip/_vendor/pkg_resources/*
+       src/pip/_vendor/platformdirs/*
+       src/pip/_vendor/pyparsing/*
+       src/pip/_vendor/rich/*
+       src/pip/_vendor/six.py
+       src/pip/_vendor/tomli/*
+       src/pip/_vendor/truststore/*
+       src/pip/_vendor/urllib3/*
+Copyright: 2010-202x, The platformdirs developers
+           2008-2020, Andrey Petrov and contributors
+           2010-2020, Benjamin Peterson
+           2003-2022, Paul T. McGuire
+           2022,      Seth Michael Larson
+                      Sindre Sorhus <sindresorhus@gmail.com>
+           2021,      Taneli Hukkinen
+           2017,      Thomas Kluyver
+           2020,      Will McGugan
+License: Expat

@@ -1,0 +1,3 @@
+Files: Source/Lib/Common/ASM_SSE2/x86inc.asm
+Copyright: 2005-2016 x264 project
+License: ISC

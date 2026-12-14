@@ -1,0 +1,3 @@
+Copyright (C) 2006 Kungliga Tekniska Högskola
+   (Royal Institute of Technology, Stockholm, Sweden).
+   All rights reserved.

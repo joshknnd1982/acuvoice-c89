@@ -1,0 +1,10 @@
+Files:
+ libs/container/include/boost/container/stable_vector.hpp
+ libs/intrusive/include/boost/intrusive/detail/ebo_functor_holder.hpp
+ libs/intrusive/include/boost/intrusive/hashtable.hpp
+Copyright:
+ 2006-2022 Ion Gaztañaga
+ 2006-2022 Ion Gazta�aga
+ 2006-2013, 2022 Joaquín M López Muñoz
+ 2006-2013, 2022 Joaqu�n M Lopez Munoz
+License: BSL-1.0

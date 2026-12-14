@@ -1,0 +1,6 @@
+Files:
+ libs/endian/*
+Copyright:
+ Beman Dawes
+ Peter Dimov
+License: BSL-1.0

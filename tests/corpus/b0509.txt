@@ -1,0 +1,5 @@
+Files:
+ libs/metaparse/*
+Copyright:
+ Abel Sinkovics
+License: BSL-1.0

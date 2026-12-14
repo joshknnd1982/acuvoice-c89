@@ -1,0 +1,19 @@
+Files:
+ libs/geometry/include/boost/geometry/algorithms/crosses.hpp
+ libs/geometry/include/boost/geometry/algorithms/detail/expand/indexed.hpp
+ libs/geometry/include/boost/geometry/algorithms/detail/expand/implementation.hpp
+ libs/geometry/include/boost/geometry/algorithms/detail/expand/point.hpp
+ libs/geometry/include/boost/geometry/algorithms/detail/expand/interface.hpp
+ libs/geometry/include/boost/geometry/algorithms/expand.hpp
+ libs/geometry/include/boost/geometry/algorithms/assign.hpp
+ libs/geometry/include/boost/geometry/algorithms/dispatch/expand.hpp
+ libs/geometry/include/boost/geometry/strategy/spherical/expand_point.hpp
+ libs/geometry/include/boost/geometry/strategy/cartesian/expand_point.hpp
+Copyright:
+ 2007-2015 Barend Gehrels
+ 2008-2015 Bruno Lalande
+ 1995-2010 Geodan
+ 2009-2015 Mateusz Loskot
+ 2014-2022 Oracle and/or its affiliates
+ 2014-2015 Samuel Debionne
+License: BSL-1.0

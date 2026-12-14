@@ -1,0 +1,3 @@
+Files: *
+Copyright: 1997-2016 Andrew G. Morgan <morgan@linux.kernel.org>
+License: BSD-3-clause or GPL-2

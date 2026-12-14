@@ -1,0 +1,9 @@
+Files:
+ libs/lexical_cast/test/lexical_cast_test.cpp
+ libs/lexical_cast/test/integral_types_test.cpp
+Copyright:
+ 2006 Alexander Nasonov
+ 2011-2022 Antony Polukhin
+ 2005 Kevlin Henney
+ 2005 Terje Sletteb
+License: BSL-1.0

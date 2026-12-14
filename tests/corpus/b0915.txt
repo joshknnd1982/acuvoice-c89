@@ -1,0 +1,4 @@
+Files: *
+Copyright: 1998-2001 Jan Hubicka <hubicka@freesoft.cz>
+           1998-2001 Kamil Toman <toman@artax.karlin.mff.cuni.cz>
+License: LGPL-2.0+

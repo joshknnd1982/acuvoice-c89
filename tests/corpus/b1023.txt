@@ -1,0 +1,5 @@
+Files: ext/kate/gstkatespu.c
+ ext/kate/gstkateutil.c
+Copyright: 2008, Vincent Penquerc'h <ogg.k.ogg.k@googlemail.com>
+  2009, Vincent Penquerc'h <ogg.k.ogg.k@googlemail.com>
+License: LGPL-2+

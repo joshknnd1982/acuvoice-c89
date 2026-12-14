@@ -1,0 +1,1 @@
+GCC is Copyright (C) 1986-2024 Free Software Foundation, Inc.

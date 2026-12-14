@@ -1,0 +1,7 @@
+Files:
+ libs/spirit/include/boost/spirit/home/support/iterators/line_pos_iterator.hpp
+Copyright:
+ 2010 Bryce Lelbach
+ 2001-2011 Joel de Guzman
+ 2014 Tomoki Imai
+License: BSL-1.0

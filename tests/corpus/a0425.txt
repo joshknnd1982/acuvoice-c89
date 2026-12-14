@@ -1,0 +1,4 @@
+Files: debian/*
+Copyright: 2014 Benjamin Drung <benjamin.drung@profitbricks.com>
+           2022-2024 Stefano Rivera <stefanor@debian.org>
+License: Expat

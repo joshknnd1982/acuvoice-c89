@@ -1,0 +1,6 @@
+Files:
+ libs/compute/CMakeLists.txt
+Copyright:
+ 2013 Kyle Lutz
+ 2020-2021 Peter Dimov
+License: BSL-1.0

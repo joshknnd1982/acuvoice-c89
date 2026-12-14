@@ -1,0 +1,10 @@
+Files:
+ libs/config/test/config_info.cpp
+ libs/filesystem/test/macro_value.hpp
+Copyright:
+ 2002 Beman Dawes
+ 2001 Darin Adler
+ 2001 Jens Maurer
+ 2001-2003 John Maddock
+ 2001 Peter Dimov
+License: BSL-1.0

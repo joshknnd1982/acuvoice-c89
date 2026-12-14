@@ -1,0 +1,7 @@
+Files: ext/chromaprint/gstchromaprint.c
+Copyright: 2006, M. Derezynski
+  2008, Eric Buehl
+  2008, Sebastian Dröge <slomo@circular-chaos.org>
+  2011, Lukáš Lalinský <lalinsky@gmail.com>
+  2012, Collabora Ltd. <tim.muller@collabora.co.uk>
+License: LGPL-2+

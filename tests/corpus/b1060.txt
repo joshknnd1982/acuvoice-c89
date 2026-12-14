@@ -1,0 +1,7 @@
+Files:
+ libs/ptr_container/include/boost/ptr_container/detail/is_convertible.hpp
+Copyright:
+ 2004 Howard Hinnant
+ 2004 Jonathan Turkanis
+ 2005 Thorsten Ottosen
+License: BSL-1.0

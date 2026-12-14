@@ -1,0 +1,3 @@
+Files: debian/po/pt_BR.po
+Copyright: (C) 2021, Sergio Durigan Junior <sergiodj@debian.org>
+License: GPL-3+

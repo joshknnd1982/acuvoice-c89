@@ -1,0 +1,8 @@
+Files:
+ test/interval0.awk
+ test/interval0.out
+ test/repetitions.awk
+ test/repetitions.dat
+ test/repetitions.out
+Copyright: 2016, jlp765
+License: GPL-2.0-only

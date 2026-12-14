@@ -1,0 +1,6 @@
+Files: cpan/Text-Tabs/*
+Copyright:
+ Copyright (C) 1996-2009 David Muir Sharnoff.
+ Copyright (C) 2005 Aristotle Pagaltzis
+ Copyright (C) 2012-2013 Google, Inc.
+License: TEXT-TABS

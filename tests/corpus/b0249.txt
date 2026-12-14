@@ -1,0 +1,3 @@
+Files: po/hr.po
+Copyright: Croatian team
+License: LGPL-2+

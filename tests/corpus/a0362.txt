@@ -1,0 +1,7 @@
+Files:
+ libs/type_traits/include/boost/type_traits/decay.hpp
+ libs/type_traits/test/decay_test.cpp
+Copyright:
+ 2005 John Maddock
+ 2005 Thorsten Ottosen
+License: BSL-1.0

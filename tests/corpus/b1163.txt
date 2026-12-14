@@ -1,0 +1,2 @@
+libquadmath/math/
+  acosq.c, asinq.c, coshq.c, erfq.c, jnq.c, powq.c, sinhq.c, tanq_kernel.c:

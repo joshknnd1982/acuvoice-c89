@@ -1,0 +1,4 @@
+Files: *
+Copyright: 2007-2013 Georg Martius <georg.martius@web.de>
+           2011 Alexey Osipov <lion-simba@jabber.ru>
+License: GPL-2.0+

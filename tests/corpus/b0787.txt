@@ -1,0 +1,3 @@
+Files: libiptc/libip4tc.c
+Copyright: 1999, Paul ``Rusty'' Russell
+License: GPL-2

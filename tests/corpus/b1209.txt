@@ -1,0 +1,6 @@
+Files:
+ libavfilter/ebur128.c
+ libavfilter/ebur128.h
+Copyright:
+ 2011, Jan Kokemüller
+License: LGPL-2.1+ and Expat

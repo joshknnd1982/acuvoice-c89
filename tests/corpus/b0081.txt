@@ -1,0 +1,3 @@
+Files: powerpc64/ecc-secp384r1-modp.asm
+Copyright: 2021 Martin Schwenke, Amitay Isaacs & Alastair D´Silva, IBM Corporation
+License: LGPL-3+ or GPL-2+

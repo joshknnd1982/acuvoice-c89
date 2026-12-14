@@ -1,0 +1,4 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: zvbi
+Upstream-Contact: Ileana Dumitrescu <ileanadumitrescu95@gmail.com>
+Source: http://github.com/zapping-vbi/zvbi

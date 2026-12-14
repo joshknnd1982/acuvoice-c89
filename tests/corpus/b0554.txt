@@ -1,0 +1,7 @@
+Files:
+ libs/lambda/*
+Copyright:
+ Gary Powell
+ Jaakko Järvi
+ Jaakko J�rvi
+License: BSL-1.0

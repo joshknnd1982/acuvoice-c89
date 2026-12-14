@@ -1,0 +1,4 @@
+Files: silk/NSQ.h
+Copyright: 2006-2011, Skype Limited.
+  2014, Vidyo.
+License: BSD-3-clause

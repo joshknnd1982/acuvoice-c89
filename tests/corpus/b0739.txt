@@ -1,0 +1,8 @@
+Files:
+ libs/iostreams/src/mapped_file.cpp
+Copyright:
+ 2002 Craig Henderson
+ 2004 Jonathan Graehl
+ 2004 Jonathan Turkanis
+ 2008 Jorge Lodos
+License: BSL-1.0

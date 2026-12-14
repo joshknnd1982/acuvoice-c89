@@ -1,0 +1,4 @@
+Files: src/3rdparty/sha1/sha1.cpp
+Copyright: Dominik Reichl <dominik.reichl@t-online.de>
+           2016 The Qt Company Ltd
+License: LGPL-3 or GPL-2

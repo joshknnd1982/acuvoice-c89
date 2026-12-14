@@ -1,0 +1,8 @@
+Files: src/corelib/io/qstorageinfo.cpp
+       src/corelib/io/qstorageinfo.h
+       src/corelib/io/qstorageinfo_mac.cpp
+       src/corelib/io/qstorageinfo_p.h
+       src/corelib/io/qstorageinfo_stub.cpp
+       src/corelib/io/qstorageinfo_win.cpp
+Copyright: 2014 Ivan Komissarov <ABBAPOH@gmail.com>
+License: LGPL-3 or GPL-2

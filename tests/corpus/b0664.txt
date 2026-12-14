@@ -1,0 +1,6 @@
+Files:
+ libs/math/test/test_polygamma.hpp
+Copyright:
+ (no info) John Maddock 2
+ 2007, 2009 Paul A. Bristow
+License: BSL-1.0

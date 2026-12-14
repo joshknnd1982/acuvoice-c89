@@ -1,0 +1,7 @@
+Files:
+ libs/smart_ptr/include/boost/smart_ptr/detail/sp_counted_base_gcc_ia64.hpp
+Copyright:
+ 2005 Ben Hutchings
+ 2001-2003 Multi Media Ltd
+ 2001-2006 Peter Dimov
+License: BSL-1.0

@@ -1,0 +1,12 @@
+Files:
+ cpan/podlators/docs/docknot.yaml
+ cpan/podlators/t/docs/changes.t
+ cpan/podlators/t/docs/spdx-license.t
+ cpan/podlators/t/lib/Test/RRA/ModuleVersion.pm
+ cpan/podlators/t/style/kwalitee.t
+ cpan/podlators/t/style/obsolete-strings.t
+Copyright:
+ Copyright 1999-2010, 2012-2022 Russ Allbery <rra@cpan.org>
+License: Expat
+Comment:
+ SPDX-License-Identifier: MIT

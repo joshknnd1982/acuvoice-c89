@@ -1,0 +1,17 @@
+Files: ext/Hash-Util/lib/Hash/Util.pm
+Copyright:
+ hv_store() is from Array::RefElem, Copyright 2000 Gisle Aas.
+License: GPL-1+ or Artistic
+Comment:
+ ----------------------------------------
+ As above, it is assumed that this file is licensed under the same terms
+ as Perl itself.
+ .
+ The copyright and license information of Array::RefElem, as fetched from
+ <https://fastapi.metacpan.org/source/GAAS/Array-RefElem-1.00/README>, is as
+ follows:
+ .
+  Copyright 2000 Gisle Aas <gisle@aas.no>
+ .
+  This library is free software; you can redistribute it and/or
+  modify it under the same terms as Perl itself.

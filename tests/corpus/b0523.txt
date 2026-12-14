@@ -1,0 +1,5 @@
+Files: src/corelib/tools/qhash.cpp
+Copyright: 2012 Giuseppe D'Angelo <dangelog@gmail.com>
+           2016 Intel Corporation
+           2016 The Qt Company Ltd.
+License: LGPL-3 or GPL-2

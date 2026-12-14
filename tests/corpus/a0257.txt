@@ -1,0 +1,9 @@
+Files: Utilities/cmzstd/*
+Copyright: 2017-2020, Facebook, Inc
+           2016-2020, Przemyslaw Skibinski
+           Przemyslaw Skibinski, Yann Collet, Facebook, Inc
+           2016, Tino Reichardt
+           2012-2020, Yann Collet
+           Yann Collet, Facebook, Inc
+           2016, present, Facebook, Inc
+License: BSD-3-Clause

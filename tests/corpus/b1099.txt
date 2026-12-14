@@ -1,0 +1,2 @@
+Copyright (C) 1991 DJ Delorie
+All rights reserved.

@@ -1,0 +1,6 @@
+Files:
+ libs/range/include/boost/range/detail/extract_optional_type.hpp
+Copyright:
+ 2009 Arno Schoedl
+ 2009 Neil Groves
+License: BSL-1.0

@@ -1,0 +1,8 @@
+Files: examples/quick/text/fonts/content/fonts/tarzeau_ocr_a.ttf
+       tests/auto/quick/qquickfontloader/data/tarzeau_ocr_a.ttf
+       tests/auto/qmltest/fontloader/tarzeau_ocr_a.ttf
+Copyright: no copyright, author John Sauter <John_Sauter@systemeyescomputerstore.com>
+License: public-domain
+ This font has been put into public domain.
+Comment:
+ https://sourceforge.net/projects/ocr-a-font/files/OCR-A/1.0/

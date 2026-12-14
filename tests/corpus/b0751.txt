@@ -1,0 +1,6 @@
+Files: plugins/sudoers/po/eo.po
+	po/eo.po
+Copyright: 2013-2019 Felipe Castro <fefcas@gmail.com>
+	2012, 2019-2023 Keith Bowes <zooplah@gmail.com>
+	2011-2013 Todd C. Miller <Todd.Miller@courtesan.com>
+License: ISC

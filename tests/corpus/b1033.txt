@@ -1,0 +1,6 @@
+Files:
+ tools/build/test/template.py
+ tools/build/test/load_dir.py
+Copyright:
+ 2005-2006 FILL SOMETHING HERE
+License: BSL-1.0

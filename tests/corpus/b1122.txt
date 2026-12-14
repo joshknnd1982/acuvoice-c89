@@ -1,0 +1,10 @@
+Files: src/corelib/text/qstring_mips_dsp_asm.S
+       src/gui/image/qimage_mips_dspr2.cpp
+       src/gui/image/qimage_mips_dspr2_asm.S
+       src/gui/painting/qdrawhelper_mips_dsp.cpp
+       src/gui/painting/qdrawhelper_mips_dsp_asm.S
+       src/gui/painting/qdrawhelper_mips_dsp_p.h
+       src/gui/painting/qdrawhelper_mips_dspr2_asm.S
+       src/gui/painting/qt_mips_asm_dsp_p.h
+Copyright: 2013 Imagination Technologies Limited, www.imgtec.com
+License: LGPL-3 or GPL-2

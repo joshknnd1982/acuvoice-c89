@@ -1,0 +1,9 @@
+Files: gst-libs/gst/video/gstsurfaceconverter.c
+ gst-libs/gst/video/gstsurfaceconverter.h
+ gst-libs/gst/video/gstsurfacemeta.c
+ gst-libs/gst/video/gstsurfacemeta.h
+ gst-libs/gst/video/videocontext.c
+ gst-libs/gst/video/videocontext.h
+Copyright: 2011, Collabora Ltd
+  2011, Intel
+License: LGPL-2+

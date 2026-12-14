@@ -1,0 +1,9 @@
+Files:
+ glib/gio/tests/memory-monitor-dbus.py.in
+ glib/gio/tests/memory-monitor-portal.py.in
+ glib/gio/tests/power-profile-monitor-dbus.py.in
+ glib/gio/tests/power-profile-monitor-portal.py.in
+Comment:
+ Unused in this particular package, see comment in glib/* entry above.
+Copyright: 2019-2021 Red Hat, Inc
+License: LGPL-3+

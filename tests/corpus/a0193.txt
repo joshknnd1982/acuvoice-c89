@@ -1,0 +1,9 @@
+Files:     spng/spng.c
+Copyright: 2018-2022 Randy <randy408@protonmail.com>
+           1995-2019 The PNG Reference Library Authors
+           2018-2019 Cosmin Truta
+           2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson
+           1996-1997 Andreas Dilger
+           1995-1996 Guy Eric Schalnat, Group 42, Inc
+           2017-2018 Arm Holdings
+License:   BSD-2-Clause and libpng-2.0

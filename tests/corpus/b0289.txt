@@ -1,0 +1,10 @@
+For the MD5 Message-Digest Algorithm (MD5Digester) component:
+ /*
+  * This is work is derived from material Copyright RSA Data Security, Inc.
+  *
+  * The RSA copyright statement and Licence for that original material is
+  * included below. This is followed by the Apache copyright statement and
+  * licence for the modifications made to that material.
+  */
+ /* Copyright (C) 1991-2, RSA Data Security, Inc. Created 1991. All
+    rights reserved.

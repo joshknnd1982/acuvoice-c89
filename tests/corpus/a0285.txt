@@ -1,0 +1,3 @@
+Files: src/gettimeofday.c src/strcasecmp.c src/timegm.c libmtwist/mt.c libmtwist/mtwist.h libmtwist/mtwist_internal.h libmtwist/seed.c
+Copyright: This is free and unencumbered software released into the public domain.
+License: public-domain

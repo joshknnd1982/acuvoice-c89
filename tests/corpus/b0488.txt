@@ -1,0 +1,12 @@
+Files:
+ libs/hana/include/boost/hana/hash.hpp
+ libs/hana/test/ext/std/array/issue_304.cpp
+ libs/hana/test/issues/github_470.cpp
+ libs/hana/test/issues/github_460.cpp
+ libs/hana/test/map/at_key.collisions.cpp
+ libs/hana/test/experimental/printable/optional.cpp
+ libs/hana/test/experimental/printable/metafunction.cpp
+ libs/hana/benchmark/find_if/compile.hana.map.erb.cpp
+Copyright:
+ 2015-2016, 2020 Jason Rice
+License: BSL-1.0

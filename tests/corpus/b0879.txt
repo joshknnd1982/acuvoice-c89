@@ -1,0 +1,4 @@
+Files: src/corelib/tools/qmessageauthenticationcode.cpp
+       src/corelib/tools/qmessageauthenticationcode.h
+Copyright: 2013 Ruslan Nigmatullin <euroelessar@yandex.ru>
+License: LGPL-3 or GPL-2

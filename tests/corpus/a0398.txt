@@ -1,0 +1,22 @@
+Files:
+ libs/phoenix/include/boost/phoenix/function/lazy_operator.hpp
+ libs/phoenix/include/boost/phoenix/function/lazy_smart.hpp
+ libs/phoenix/include/boost/phoenix/function/lazy_list.hpp
+ libs/phoenix/include/boost/phoenix/function/lazy_prelude.hpp
+ libs/phoenix/include/boost/phoenix/function/lazy_signature.hpp
+ libs/phoenix/include/boost/phoenix/function/lazy_reuse.hpp
+ libs/phoenix/test/function/lazy_fold_tests.cpp
+ libs/phoenix/test/function/lazy_list2_tests.cpp
+ libs/phoenix/test/function/lazy_ptr_tests.cpp
+ libs/phoenix/test/function/lazy_thunk_tests.cpp
+ libs/phoenix/test/function/lazy_list3_tests.cpp
+ libs/phoenix/test/function/lazy_compose_tests.cpp
+ libs/phoenix/test/function/lazy_list_tests.cpp
+ libs/phoenix/test/function/lazy_operator_tests.cpp
+ libs/phoenix/test/function/lazy_scan_tests.cpp
+Copyright:
+ 2000-2003 Brian McNamara
+ 2001-2007 Joel de Guzman
+ 2015 John Fletcher
+ 2000-2003 Yannis Smaragdakis
+License: BSL-1.0

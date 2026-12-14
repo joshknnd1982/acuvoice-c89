@@ -1,0 +1,6 @@
+Files: src/corelib/tools/qsharedpointer.cpp
+       src/corelib/tools/qsharedpointer_impl.h
+Copyright: 2020 Intel Corporation
+           2019 Klarälvdalens Datakonsult AB.
+           2019-2020 The Qt Company Ltd.
+License: LGPL-3 or GPL-2

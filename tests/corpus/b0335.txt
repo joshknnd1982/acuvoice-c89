@@ -1,0 +1,8 @@
+Files: src/network/ssl/qsslellipticcurve.cpp
+       src/network/ssl/qsslellipticcurve.h
+       src/network/ssl/qsslellipticcurve_dummy.cpp
+       src/network/ssl/qsslpresharedkeyauthenticator.cpp
+       src/network/ssl/qsslpresharedkeyauthenticator.h
+       src/network/ssl/qsslpresharedkeyauthenticator_p.h
+Copyright: 2014 Governikus GmbH & Co. KG.
+License: LGPL-3 or GPL-2

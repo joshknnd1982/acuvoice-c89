@@ -1,0 +1,20 @@
+# Functions of avcore.dll implemented by hand in src/port_*.c
+# (the generator emits no translated body for these)
+1000cdc0  # txtstr_to_sndfil
+1000d0f0  # txtfil_to_sndfil
+1000d430  # txtstr_to_sndbuf
+1000da00  # free_sndbuf
+1000b810  # get_av_version
+1000ff30  # fs_open
+10010000  # fs_close
+10010020  # fs_check
+10010090  # fs_seek
+100100e0  # fs_size
+100100f0  # fs_write
+10010120  # fs_read
+10010150  # fs_fread
+1000fc60  # str_copy
+1000fc80  # str_cat
+1000fca0  # str_len
+10018200  # print_in_error_file
+100412b0  # CreateHeader

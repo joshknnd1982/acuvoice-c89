@@ -1,0 +1,5 @@
+Files: debian/*
+Copyright: 2009, Fabien Boucher <fabien.dot.boucher@gmail.com>
+           2018, Nicolas Braud-Santoni <nicolas@braud-santoni.eu>
+           2020-2022, Nicolas Mora <babelouest@debian.org>
+License: Expat

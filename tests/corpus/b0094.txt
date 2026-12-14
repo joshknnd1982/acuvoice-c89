@@ -1,0 +1,7 @@
+Files:
+ libs/multi_index/example/Jamfile.v2
+ libs/multi_index/perf/Jamfile.v2
+ libs/multi_index/test/Jamfile.v2
+Copyright:
+ 2003-2020 Joaqu�n M L�pez Mu�oz
+License: BSL-1.0

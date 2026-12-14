@@ -1,0 +1,9 @@
+Files:
+ ext/Amiga-ARexx/*
+ ext/Amiga-Exec/*
+Copyright:
+ Copyright (C) 2013 by Andy Broad.
+License: GPL-1+ or Artistic
+Comment:
+ There is no license information included. It is assumed that this
+ distribution is licensed under the same terms as Perl itself.

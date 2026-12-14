@@ -1,0 +1,4 @@
+Files: coders/flif.c
+Copyright: 2016, Jon Sneyers
+           1999-2018, ImageMagick Studio LLC
+License: ImageMagick

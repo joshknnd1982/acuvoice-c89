@@ -1,0 +1,3 @@
+Files: po/gl.po
+Copyright: Fran Diéguez
+License: LGPL-2+

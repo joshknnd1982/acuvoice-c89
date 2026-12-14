@@ -1,0 +1,5 @@
+Files: src/corelib/tools/qringbuffer.cpp
+       src/network/socket/qtcpserver_p.h
+Copyright: 2015-2016 Alex Trotsenko <alex1973tr@gmail.com>
+           2016 The Qt Company Ltd.
+License: LGPL-3 or GPL-2

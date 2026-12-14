@@ -1,0 +1,3 @@
+Files: py/nftables.py
+Copyright: 2018 Phil Sutter <phil@nwl.cc>
+License: GPL-2

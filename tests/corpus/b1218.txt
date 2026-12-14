@@ -1,0 +1,3 @@
+Files: *
+Copyright: 2001-2004, 2010, 2012-2023, g10 Code GmbH
+License: LGPL-2.1+

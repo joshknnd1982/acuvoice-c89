@@ -1,0 +1,8 @@
+Files: src/plugins/generic/bsdkeyboard/main.cpp
+       src/plugins/generic/bsdkeyboard/qbsdkeyboard.cpp
+       src/plugins/generic/bsdkeyboard/qbsdkeyboard.h
+       src/plugins/generic/bsdmouse/main.cpp
+       src/plugins/generic/bsdmouse/qbsdmouse.cpp
+       src/plugins/generic/bsdmouse/qbsdmouse.h
+Copyright: 2015-2016 Oleksandr Tymoshenko <gonzo@bluezbox.com>
+License: LGPL-3 or GPL-2

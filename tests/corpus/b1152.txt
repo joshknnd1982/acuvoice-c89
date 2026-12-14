@@ -1,0 +1,7 @@
+Files:
+ libs/graph/include/boost/pending/container_traits.hpp
+Copyright:
+ 2010 Ignacy Gawedzki
+ 2004 Jeremy G. Siek
+ 2010 Thomas Claveirole
+License: BSL-1.0

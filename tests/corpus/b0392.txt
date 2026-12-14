@@ -1,0 +1,7 @@
+Files: src/corelib/io/qlockfile.cpp
+       src/corelib/io/qlockfile_unix.cpp
+       src/corelib/io/qlockfile_win.cpp
+Copyright: 2013 David Faure <faure@kde.org>
+           2017 Intel Corporation
+           2016 The Qt Company Ltd.
+License: LGPL-3 or GPL-2

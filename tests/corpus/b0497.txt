@@ -1,0 +1,5 @@
+Files:
+ libs/iostreams/test/close_test.cpp
+Copyright:
+ 2007 CodeRage
+License: BSL-1.0

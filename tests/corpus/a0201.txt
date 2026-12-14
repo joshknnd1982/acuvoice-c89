@@ -1,0 +1,3 @@
+Files: po/hi.po
+Copyright: G Karunakar
+License: LGPL-2+

@@ -1,0 +1,2 @@
+Implementations of the MD4 algorithm are subject to the following
+notice:

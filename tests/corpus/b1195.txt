@@ -1,0 +1,3 @@
+Files: build-aux/*
+Copyright: Copyright 1996-2010 Free Software Foundation, Inc.
+License: GPL-2+

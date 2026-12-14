@@ -1,0 +1,7 @@
+Files:
+ libs/spirit/*
+Copyright:
+ Dan Nuffer
+ Hartmut Kaiser
+ Joel de Guzman
+License: BSL-1.0

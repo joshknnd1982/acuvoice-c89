@@ -1,0 +1,33 @@
+Files:
+ libs/icl/example/splititvmap_shell_/splititvmap_shell.cpp
+ libs/icl/example/custom_interval_/custom_interval.cpp
+ libs/icl/example/partys_height_average_/partys_height_average.cpp
+ libs/icl/example/partys_tallest_guests_/partys_tallest_guests.cpp
+ libs/icl/example/interval_container_/interval_container.cpp
+ libs/icl/example/static_interval_/static_interval.cpp
+ libs/icl/example/user_groups_/user_groups.cpp
+ libs/icl/example/itvset_shell_/itvset_shell.cpp
+ libs/icl/example/man_power_/man_power.cpp
+ libs/icl/example/month_and_week_grid_/month_and_week_grid.cpp
+ libs/icl/example/party_/party.cpp
+ libs/icl/example/dynamic_interval_/dynamic_interval.cpp
+ libs/icl/example/std_copy_/std_copy.cpp
+ libs/icl/example/toytime.hpp
+ libs/icl/example/overlap_counter_/overlap_counter.cpp
+ libs/icl/example/boost_party_/boost_party.cpp
+ libs/icl/example/interval_/interval.cpp
+ libs/icl/example/std_transform_/std_transform.cpp
+ libs/icl/doc/Jamfile.v2
+ libs/icl/include/boost/icl/type_traits/to_string.hpp
+ libs/icl/include/boost/icl/type_traits/value_size.hpp
+ libs/icl/include/boost/icl/interval_set.hpp
+ libs/icl/include/boost/icl/interval_base_map.hpp
+ libs/icl/include/boost/icl/split_interval_set.hpp
+ libs/icl/include/boost/icl/detail/set_algo.hpp
+ libs/icl/include/boost/icl/detail/notate.hpp
+ libs/icl/include/boost/icl/split_interval_map.hpp
+ libs/icl/include/boost/icl/interval_base_set.hpp
+Copyright:
+ 1999-2006 Cortex Software GmbH
+ 2007-2012 Joachim Faulhaber
+License: BSL-1.0

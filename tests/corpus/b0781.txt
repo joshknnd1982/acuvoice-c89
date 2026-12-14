@@ -1,0 +1,3 @@
+Files: lib/libv4l2/*
+Copyright: 2008-2011, Hans de Goede <hdegoede@redhat.com>
+License: LGPL-2.1+

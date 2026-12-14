@@ -1,0 +1,9 @@
+Files:
+ libs/spirit/workbench/qi/keywords.cpp
+ libs/spirit/include/boost/spirit/repository/home/qi/directive/kwd.hpp
+ libs/spirit/include/boost/spirit/repository/home/qi/operator/keywords.hpp
+ libs/spirit/repository/test/qi/keywords.cpp
+Copyright:
+ 2001-2011 Joel de Guzman
+ 2011-2012 Thomas Bernard
+License: BSL-1.0

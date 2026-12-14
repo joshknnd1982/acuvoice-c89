@@ -1,0 +1,3 @@
+Files: common/tlv-parser.c
+Copyright: 2023 g10 Code GmbH
+License: LGPL-2.1+

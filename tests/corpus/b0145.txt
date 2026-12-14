@@ -1,0 +1,4 @@
+Files: coders/rgf.c
+Copyright: 2013, Brian Wheeler
+           1999-2019, ImageMagick Studio LLC
+License: ImageMagick

@@ -1,0 +1,5 @@
+Files: blowfish.h
+Copyright: 1998, 2001 Free Software Foundation, Inc.
+           1998, 2001 Ray Dassen
+           1998, 2001 Niels Möller
+License: LGPL-3+ or GPL-2+

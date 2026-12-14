@@ -1,0 +1,1 @@
+- dinbrief: lppl 1.1+, but with additional restrictions which are non-free

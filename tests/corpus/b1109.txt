@@ -1,0 +1,7 @@
+Files:
+ libs/property_tree/*
+Copyright:
+ Marcin Kalicinski
+ Richard Hodges
+ Sebastian Redl
+License: BSL-1.0

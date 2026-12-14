@@ -1,0 +1,7 @@
+Files:
+ libs/predef/test/test_cmake/CMakeLists.txt
+ libs/predef/test/test_cmake/main.cpp
+Copyright:
+ 2018 Mike Dev
+ 2018 Rene Rivera
+License: BSL-1.0

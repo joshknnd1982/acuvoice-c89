@@ -1,0 +1,3 @@
+Files: include/drm-uapi/sync_file.h
+Copyright: 2012 Google, Inc.
+License: GPL-1+

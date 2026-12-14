@@ -1,0 +1,6 @@
+Files:
+ libs/signals2/doc/Jamfile.v2
+Copyright:
+ 2005 Daniel James
+ 2009 Frank Mori Hess
+License: BSL-1.0

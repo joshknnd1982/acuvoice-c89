@@ -1,0 +1,9 @@
+Files:
+ libs/core/include/boost/core/ref.hpp
+Copyright:
+ 2014 Agustin Berge
+ 2002 David Abrahams
+ 2014 Glen Joseph Fernandes
+ 1999-2000 Jaakko Järvi
+ 2001-2002 Peter Dimov
+License: BSL-1.0

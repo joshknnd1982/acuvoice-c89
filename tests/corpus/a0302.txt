@@ -1,0 +1,3 @@
+Files: debian/*
+Copyright: Copyright (c) 2012 Canonical Ltd
+License: LGPL-2.1+

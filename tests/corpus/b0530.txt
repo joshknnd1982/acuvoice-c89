@@ -1,0 +1,33 @@
+Files:
+ tools/build/test/conditionals.py
+ tools/build/test/project_test4.py
+ tools/build/test/alias.py
+ tools/build/test/project_dependencies.py
+ tools/build/test/dependency_test.py
+ tools/build/test/build_dir.py
+ tools/build/test/test_all.py
+ tools/build/test/use_requirements.py
+ tools/build/test/default_build.py
+ tools/build/test/symlink.py
+ tools/build/test/project_test3.py
+ tools/build/test/searched_lib.py
+ tools/build/test/project-test4/jamfile.jam
+ tools/build/test/relative_sources.py
+ tools/build/test/chain.py
+ tools/build/test/make_rule.py
+ tools/build/test/alternatives.py
+ tools/build/test/stage.py
+ tools/build/test/path_features.py
+ tools/build/test/test2.py
+ tools/build/test/static_and_shared_library.py
+ tools/build/src/kernel/modules.jam
+ tools/build/src/kernel/errors.jam
+ tools/build/src/util/set.jam
+ tools/build/src/util/indirect.jam
+ tools/build/src/build/scanner.jam
+ tools/build/src/build/type.jam
+ tools/build/src/build/property-set.jam
+Copyright:
+ 2001-2005 David Abrahams
+ 2002-2006 Vladimir Prus
+License: BSL-1.0

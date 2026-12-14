@@ -1,0 +1,5 @@
+Files:
+ libs/numeric/ublas/test/test_matrix_vector.cpp
+Copyright:
+ 2013 Joaquim Duran
+License: BSL-1.0

@@ -1,0 +1,8 @@
+Files: src/test/OpenEXRTest/compareDwa.cpp
+  src/test/OpenEXRTest/compareDwa.h
+  src/test/OpenEXRTest/testDwaCompressorSimd.cpp
+  src/test/OpenEXRTest/testDwaCompressorSimd.h
+  src/test/OpenEXRTest/testRle.cpp
+  src/test/OpenEXRTest/testRle.h
+Copyright: 2009-2014, DreamWorks Animation LLC.
+License: BSD-3-clause

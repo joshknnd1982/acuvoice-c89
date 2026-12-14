@@ -1,0 +1,5 @@
+Files: backends/alpm/*
+Copyright: 2007, Andreas Obergrusberger <tradiaz@yahoo.de>
+  2008-2010, Valeriy Lyasotskiy <onestep@ukr.net>
+  2010-2011, Jonathan Conder <jonno.conder@gmail.com>
+License: GPL-2+

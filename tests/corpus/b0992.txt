@@ -1,0 +1,7 @@
+Files:
+ libs/random/include/boost/random/exponential_distribution.hpp
+Copyright:
+ 2016 Jason Rhinelander
+ 2000-2001 Jens Maurer
+ 2011 Steven Watanabe
+License: BSL-1.0

@@ -1,0 +1,4 @@
+Files: src-separate/duk_util_tinyrandom.c
+Copyright: 2016 David Blackman and Sebastiano Vigna (vigna@acm.org)
+License: CC0
+Comment: only the xoroshiro128plus algorithm has this license

@@ -1,0 +1,5 @@
+Files:
+ libs/config/include/boost/config/platform/cloudabi.hpp
+Copyright:
+ 2015 Nuxi
+License: BSL-1.0

@@ -1,0 +1,5 @@
+Files: atk-adaptor/adaptors/*
+Copyright: 2008, Novell, Inc.
+  2001, 2002, Ximian, Inc.
+  2001, 2002, Sun Microsystems Inc.
+License: LGPL-2.1+

@@ -1,0 +1,13 @@
+Files:
+ libs/algorithm/include/boost/algorithm/minmax_element.hpp
+ libs/algorithm/include/boost/algorithm/minmax.hpp
+ libs/algorithm/minmax/example/minmax_ex.cpp
+ libs/algorithm/minmax/example/Jamfile
+ libs/algorithm/minmax/example/minmax_timer.cpp
+ libs/algorithm/minmax/test/minmax_test.cpp
+ libs/algorithm/minmax/test/Jamfile.v2
+ libs/algorithm/minmax/test/minmax_element_test.cpp
+ libs/numeric/interval/test/bugs.hpp
+Copyright:
+ 2002-2004 Hervé Brönnimann
+License: BSL-1.0

@@ -1,0 +1,3 @@
+Files: docs/reference/*
+Copyright: The FreeType Project
+License: FTL

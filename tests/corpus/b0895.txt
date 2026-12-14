@@ -1,0 +1,5 @@
+Files: PerlMagick/demo/annotate_words.pl
+Copyright: 2008, Joseph B. Milosch a.k.a zentara
+           2008, Rick Mabry
+License: ImageMagick
+Comment: Posted on imagemagick user list.

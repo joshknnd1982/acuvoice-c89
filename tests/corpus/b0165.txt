@@ -1,0 +1,5 @@
+Files:
+ libs/thread/test/sync/mutual_exclusion/with_lock_guard/with_lock_guard_simple.cpp
+Copyright:
+ 2013 Ruslan Baratov
+License: BSL-1.0

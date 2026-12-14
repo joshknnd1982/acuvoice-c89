@@ -1,0 +1,6 @@
+Files: coders/jp2.c
+Copyright: 2001, Nathan Brown
+           2002-2009, GraphicsMagick Group
+           2001-2019, ImageMagick Studio LLC
+License: ImageMagickPartGraphicsMagick
+Comment: use the libjasper under BSD-2 and libjpeg under BDS-3 like

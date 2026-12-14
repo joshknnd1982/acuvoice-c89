@@ -1,0 +1,9 @@
+Files: cpan/Unicode-Collate/Collate/allkeys.txt
+Copyright:
+ Copyright (c) 2020 Unicode, Inc.
+License: Unicode
+Comment:
+ For terms of use, see http://www.unicode.org/terms_of_use.html
+ ----------------------------------------
+ See below for the full text of this license as downloaded from the above URL
+ on Tue, 26 Apr 2011 14:41:24 +0300.

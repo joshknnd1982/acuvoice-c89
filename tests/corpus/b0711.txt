@@ -1,0 +1,6 @@
+Files: extensions/libxt_SET.c
+Copyright: 2000-2002, Joakim Axelsson <gozem@linux.nu>
+                      Patrick Schaaf <bof@bof.de>
+                      Martin Josefsson <gandalf@wlug.westbo.se>
+           2003-2010, Jozsef Kadlecsik <kadlec@blackhole.kfki.hu>
+License: GPL-2

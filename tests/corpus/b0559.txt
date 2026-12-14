@@ -1,0 +1,8 @@
+Files:
+ libs/winapi/include/boost/winapi/system.hpp
+ libs/winapi/include/boost/winapi/time.hpp
+Copyright:
+ 2015, 2017 Andrey Semashev
+ 2014 Microsoft Corporation
+ 2010 Vicente J. Botet Escriba
+License: BSL-1.0

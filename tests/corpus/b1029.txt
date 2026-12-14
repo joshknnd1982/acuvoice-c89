@@ -1,0 +1,4 @@
+License: MPL-1.1
+ Code imported from cmph project, which describes it as "LGPL-2 and MPL 1.1"
+ On Debian systems, a copy of the MPL version 1.1 can be found in
+ /usr/share/common-licenses/MPL-1.1.

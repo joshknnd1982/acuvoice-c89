@@ -1,0 +1,4 @@
+Files: tests/benchmarks/corelib/tools/qalgorithms/tst_qalgorithms.cpp
+Copyright: 2012 Robin Burchell <robin.burchell@viroteck.net>
+           2016 The Qt Company Ltd.
+License: GPL-3 with Qt-1.0 exception

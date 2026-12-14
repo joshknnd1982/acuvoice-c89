@@ -1,0 +1,11 @@
+Files:
+ libs/atomic/include/boost/atomic/detail/caps_arch_gcc_arm.hpp
+ libs/atomic/include/boost/atomic/detail/caps_linux_arm.hpp
+ libs/atomic/include/boost/atomic/detail/fence_ops_linux_arm.hpp
+ libs/atomic/include/boost/atomic/detail/core_ops_linux_arm.hpp
+Copyright:
+ 2014, 2020, 2022 Andrey Semashev
+ 2009, 2011 Helge Bahmann
+ 2009 Phil Endecott
+ 2013 Tim Blechmann
+License: BSL-1.0

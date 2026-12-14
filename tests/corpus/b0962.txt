@@ -1,0 +1,8 @@
+Files: src/basic/MurmurHash2.c
+       src/basic/MurmurHash2.h
+       src/libsystemd/sd-journal/lookup3.c
+       src/libsystemd/sd-journal/lookup3.h
+Copyright: none
+License: public-domain
+ You can use this free for any purpose. It's in the public domain. It has no
+ warranty.

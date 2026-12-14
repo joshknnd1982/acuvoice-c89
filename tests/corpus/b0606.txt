@@ -1,0 +1,4 @@
+Files: common/t-b64.c
+Copyright: 2008 Free Software Foundation, Inc.
+ 2008, 2023 g10 Code GmbH
+License: LGPL-2.1+

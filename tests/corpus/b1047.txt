@@ -1,0 +1,5 @@
+Files: src/3rdparty/masm/disassembler/mips32/Mips32Opcode.h
+       src/3rdparty/masm/disassembler/mips32/Mips32Opcode.cpp
+       src/3rdparty/masm/disassembler/Mips32Disassembler.cpp
+Copyright: 2015 Cisco Systems, Inc.
+License: BSD-2-clause

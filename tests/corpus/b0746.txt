@@ -1,0 +1,7 @@
+Files: pod/perlembed.pod
+Copyright:
+ Copyright (C) 1995, 1996, 1997, 1998 Doug MacEachern and Jon Orwant.  All
+ Rights Reserved.
+License: GPL-1+ or Artistic
+Comment:
+ This document may be distributed under the same terms as Perl itself.

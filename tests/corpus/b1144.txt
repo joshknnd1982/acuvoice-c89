@@ -1,0 +1,11 @@
+Files: perl.c
+Copyright:
+ Copyright (C) 1987-2022 by Larry Wall and others
+ OS/2 port Copyright (c) 1990, 1991, Raymond Chen, Kai Uwe Rommel
+ Version 5 port Copyright (c) 1994-2002, Andreas Kaiser, Ilya Zakharevich
+License: GPL-1+ or Artistic
+Comment:
+ This file is a part of Perl itself, licensed as above.
+ ----------------------------------------
+ These copyright notices are embedded in the code, and possibly apply
+ to other files as well.

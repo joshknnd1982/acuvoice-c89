@@ -1,0 +1,19 @@
+Files:
+ libs/chrono/example/timer.hpp
+ libs/chrono/include/boost/chrono/detail/inlined/win/chrono.hpp
+ libs/chrono/include/boost/chrono/detail/inlined/chrono.hpp
+ libs/chrono/include/boost/chrono/detail/inlined/mac/chrono.hpp
+ libs/chrono/include/boost/chrono/detail/inlined/mac/process_cpu_clocks.hpp
+ libs/chrono/include/boost/chrono/detail/inlined/posix/chrono.hpp
+ libs/chrono/include/boost/chrono/detail/inlined/posix/process_cpu_clocks.hpp
+ libs/chrono/include/boost/chrono/detail/inlined/posix/thread_clock.hpp
+ libs/chrono/perf/Jamfile.v2
+ libs/chrono/build/Jamfile.v2
+ libs/chrono/test/run_timer_test.cpp
+ libs/chrono/test/Jamfile.v2
+ libs/chrono/src/chrono.cpp
+ libs/ratio/example/config.hpp
+Copyright:
+ 1994, 2002-2003, 2006, 2008 Beman Dawes
+ 2009-2012 Vicente J. Botet Escriba
+License: BSL-1.0

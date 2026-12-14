@@ -1,0 +1,5 @@
+Files: lib/smb.c
+ lib/smb.h
+Copyright: 2014, 2018, Bill Nagel <wnagel@tycoint.com>, Exacq Technologies
+  2018-2022, Daniel Stenberg, <daniel@haxx.se>, et al.
+License: curl

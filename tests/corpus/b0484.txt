@@ -1,0 +1,3 @@
+* The copyright holder's name is not used to endorse or promote
+     products derived from this software without specific prior
+     written permission.

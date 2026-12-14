@@ -1,0 +1,7 @@
+Files: cpan/Pod-Escapes/*
+Copyright:
+ Copyright (c) 2001-2004 Sean M. Burke.  All rights reserved.
+License: GPL-1+ or Artistic
+Comment:
+ This library is free software; you can redistribute it and/or modify
+ it under the same terms as Perl itself.

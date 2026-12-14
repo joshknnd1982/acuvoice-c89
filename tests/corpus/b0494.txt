@@ -1,0 +1,3 @@
+Files: contrib/session-helper/cd-session.h
+Copyright: © 2012 Richard Hughes <richard@hughsie.com>
+License: LGPL-2.1+

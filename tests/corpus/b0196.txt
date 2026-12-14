@@ -1,0 +1,7 @@
+Files:
+ libs/math/include/boost/math/special_functions/nonfinite_num_facets.hpp
+Copyright:
+ 2006 Johan Rade
+ 2012 K R Walker
+ 2011-2012 Paul A. Bristow
+License: BSL-1.0

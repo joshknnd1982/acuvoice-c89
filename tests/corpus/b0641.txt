@@ -1,0 +1,15 @@
+Files:
+ libs/spirit/classic/test/escape_char_parser_tests.cpp
+ libs/spirit/classic/test/fixed_size_queue_tests.cpp
+ libs/spirit/classic/test/fixed_size_queue_fail_tests.cpp
+ libs/spirit/include/boost/spirit/home/classic/tree/ast.hpp
+ libs/spirit/include/boost/spirit/home/classic/tree/tree_to_xml.hpp
+ libs/spirit/include/boost/spirit/home/classic/tree/parse_tree_utils.hpp
+ libs/spirit/include/boost/spirit/home/classic/tree/parse_tree.hpp
+ libs/spirit/include/boost/spirit/home/classic/tree/impl/tree_to_xml.ipp
+ libs/spirit/include/boost/spirit/home/classic/tree/impl/parse_tree_utils.ipp
+ libs/spirit/include/boost/spirit/home/classic/utility/impl/escape_char.ipp
+Copyright:
+ 2001-2003 Daniel Nuffer
+ 2001-2008 Hartmut Kaiser
+License: BSL-1.0

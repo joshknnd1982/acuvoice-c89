@@ -1,0 +1,3 @@
+Files: src/iscygpty.*
+Copyright: 2015-2023 K.Takata
+License: Expat or Vim

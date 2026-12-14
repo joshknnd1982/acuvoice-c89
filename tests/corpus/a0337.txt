@@ -1,0 +1,5 @@
+Files: gst/librfb/d3des.c
+ gst/librfb/d3des.h
+Copyright: 1988-1992, Richard Outerbridge
+  1999, AT&T Laboratories Cambridge.
+License: MIT/X11 (BSD like)

@@ -1,0 +1,7 @@
+Files:
+ libs/math/example/inspect_fp.cpp
+ libs/math/include/boost/math/special_functions/detail/fp_traits.hpp
+ libs/math/test/almost_equal.ipp
+Copyright:
+ 2006 Johan Rade
+License: BSL-1.0

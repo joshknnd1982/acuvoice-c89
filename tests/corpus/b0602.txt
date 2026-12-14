@@ -1,0 +1,14 @@
+Files:
+ libs/predef/build.jam
+ libs/predef/doc/history.adoc
+ libs/predef/doc/todo.adoc
+ libs/predef/azure-pipelines.yml
+ libs/predef/appveyor.yml
+ tools/build/src/engine/mem.h
+ tools/build/src/engine/startup.h
+ tools/build/src/engine/startup.cpp
+ tools/build/src/tools/features/compileflags-feature.jam
+ tools/build/src/tools/features/response-file-feature.jam
+Copyright:
+ 2006-2022 René Ferdinand Rivera Morell
+License: BSL-1.0

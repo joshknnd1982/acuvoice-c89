@@ -1,0 +1,4 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: dconf
+Upstream-Contact: Ryan Lortie <desrt@desrt.ca>
+Source: https://download.gnome.org/sources/dconf/

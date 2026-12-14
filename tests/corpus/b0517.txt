@@ -1,0 +1,13 @@
+Files:
+ libs/numeric/ublas/include/boost/numeric/ublas/expression_types.hpp
+ libs/numeric/ublas/include/boost/numeric/ublas/exception.hpp
+ libs/numeric/ublas/include/boost/numeric/ublas/hermitian.hpp
+ libs/numeric/ublas/include/boost/numeric/ublas/io.hpp
+ libs/numeric/ublas/include/boost/numeric/ublas/blas.hpp
+ libs/numeric/ublas/include/boost/numeric/ublas/fwd.hpp
+ libs/numeric/ublas/test/README
+Copyright:
+ 2000-2013 David Bellot
+ 2000-2013 Joerg Walter
+ 2000-2013 Mathias Koch
+License: BSL-1.0

@@ -1,0 +1,4 @@
+Files: iptables/iptables-apply
+Copyright: 2006, Martin F. Krafft <madduck@madduck.net>
+           2010, GW <gw.2010@tnode.com or http://gw.tnode.com/>
+License: Artistic

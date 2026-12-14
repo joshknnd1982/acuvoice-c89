@@ -1,0 +1,22 @@
+Files:
+ runtime/ftplugin/jsonc.vim
+ runtime/ftplugin/julia.vim
+ runtime/ftplugin/wat.vim
+ runtime/indent/julia.vim
+ runtime/indent/wat.vim
+ runtime/syntax/bitbake.vim
+ runtime/syntax/json.vim
+ runtime/syntax/jsonc.vim
+ runtime/syntax/julia.vim
+ runtime/syntax/nix.vim
+ runtime/syntax/wat.vim
+Copyright:
+ 2013 Jeroen Ruigrok van der Werven, Eli Parra
+ 2016 rhysd
+ 2021 Izhak Jakov
+ 2012-2016 Carlo Baldassi
+ 2004 Chris Larson
+ 2008 Ricardo Salveti
+ 2022 Daiderd Jordan
+ 2022 James Fleming
+License: Expat

@@ -1,0 +1,8 @@
+Files:
+ libs/python/example/numpy/dtype.cpp
+ libs/python/example/numpy/fromdata.cpp
+ libs/python/example/numpy/ufunc.cpp
+ libs/python/example/numpy/ndarray.cpp
+Copyright:
+ 2011-2012 Ankit Daftery
+License: BSL-1.0

@@ -1,0 +1,22 @@
+Files:
+ libs/range/doc/boost_range.qbk
+ libs/range/include/boost/range/algorithm_ext.hpp
+ libs/range/include/boost/range/adaptors.hpp
+ libs/range/include/boost/range/sub_range.hpp
+ libs/range/include/boost/range/adaptor/reversed.hpp
+ libs/range/include/boost/range/adaptor/indirected.hpp
+ libs/range/include/boost/range/adaptor/adjacent_filtered.hpp
+ libs/range/include/boost/range/adaptor/map.hpp
+ libs/range/include/boost/range/adaptor/tokenized.hpp
+ libs/range/include/boost/range/adaptor/filtered.hpp
+ libs/range/include/boost/range/adaptor/transformed.hpp
+ libs/range/include/boost/range/adaptor/copied.hpp
+ libs/range/include/boost/range/adaptor/sliced.hpp
+ libs/range/include/boost/range/adaptor/argument_fwd.hpp
+ libs/range/include/boost/range/adaptor/uniqued.hpp
+ libs/range/test/combine.cpp
+ libs/range/test/Jamfile.v2
+Copyright:
+ 2003-2010, 2014 Neil Groves
+ 2003-2010 Thorsten Ottosen
+License: BSL-1.0

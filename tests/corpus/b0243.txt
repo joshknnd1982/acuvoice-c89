@@ -1,0 +1,7 @@
+Files:
+ libs/config/test/boost_no_ops_in_namespace.ipp
+Copyright:
+ 1999 David Abrahams
+ 1999 Jeremy G. Siek
+ 2001 John Maddock
+License: BSL-1.0

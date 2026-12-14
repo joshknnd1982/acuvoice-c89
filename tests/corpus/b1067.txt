@@ -1,0 +1,4 @@
+Files: src/win/detect-wakeup.c
+ src/win/fs-fd-hash-inl.h
+Copyright: 2015-2024, libuv project contributors.
+License: Expat

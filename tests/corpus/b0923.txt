@@ -1,0 +1,5 @@
+Files: trust/test-edk2.c
+ trust/test-jks.c
+Copyright: 2013, 2018, 2019, 2023, Red Hat Inc.
+ 2011, Collabora Ltd.
+License: BSD-3-clause

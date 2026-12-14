@@ -1,0 +1,13 @@
+Files:
+ libs/fusion/include/boost/fusion/adapted/std_array.hpp
+ libs/fusion/include/boost/fusion/adapted/std_array/detail/is_sequence_impl.hpp
+ libs/fusion/include/boost/fusion/adapted/std_array/detail/is_view_impl.hpp
+ libs/fusion/include/boost/fusion/adapted/std_array/detail/begin_impl.hpp
+ libs/fusion/include/boost/fusion/adapted/std_array/detail/end_impl.hpp
+ libs/fusion/include/boost/fusion/adapted/std_array/detail/size_impl.hpp
+ libs/fusion/include/boost/fusion/adapted/std_array/std_array_iterator.hpp
+Copyright:
+ 2005-2006 Dan Marsden
+ 2001-2011 Joel de Guzman
+ 2013 Mateusz Loskot
+License: BSL-1.0

@@ -1,0 +1,4 @@
+Files: libsmartcols/*
+Copyright:  2009-2014 Karel Zak <kzak@redhat.com>
+            2014 Ondrej Oprala <ooprala@redhat.com>
+License: LGPL-2.1+

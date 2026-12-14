@@ -1,0 +1,6 @@
+Files:
+ pango/emoji_presentation_scanner.c
+ pango/emoji_presentation_scanner.rl
+Copyright:
+ 2018 The Chromium Authors
+License: Chromium-BSD-style

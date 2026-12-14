@@ -1,0 +1,4 @@
+Files: debian/manpages/db5.3_codegen.1
+Copyright: 2010 by Thorsten Glaser <tg@debian.org>
+           1996,2008 Oracle. All rights reserved.
+License: Sleepycat and BSD-3-clause

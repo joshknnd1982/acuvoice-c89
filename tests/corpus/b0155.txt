@@ -1,0 +1,8 @@
+Files: atspi/atspi-device.c
+  atspi/atspi-device.h
+  atspi/atspi-device-legacy.c
+  atspi/atspi-device-legacy.h
+  atspi/atspi-device-x11.c
+  atspi/atspi-device-x11.h
+Copyright: 2020 SUSE LLC.
+License: LGPL-2.1+

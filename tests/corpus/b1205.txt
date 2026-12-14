@@ -1,0 +1,4 @@
+Files: coders/wpg.c
+Copyright: 2000, Jaroslav Fojtik
+           1999-2018, ImageMagick Studio LLC
+License: ImageMagick

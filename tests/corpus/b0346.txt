@@ -1,0 +1,5 @@
+Files: libiberty/bsearch.c
+ libiberty/random.c
+ libiberty/strtoul.c
+Copyright: 1983, 1990, Regents of the University of California
+License: BSD-3-clause

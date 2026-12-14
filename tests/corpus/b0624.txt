@@ -1,0 +1,9 @@
+Files:
+ tools/build/src/engine/boost-jam.spec
+Copyright:
+ 1993-2002 Christopher Seiwald
+ 2001-2006 David Abrahams
+ 1993-2002 Perforce Software, Inc
+ 2002-2006 Rene Rivera
+ 2003-2006 Vladimir Prus
+License: BSL-1.0 and Jam

@@ -1,0 +1,11 @@
+Files: debian/*
+Copyright:
+ 2004 Christopher L Cheney <ccheney@debian.org>
+ 2005-2007 Adeodato Simó <dato@net.com.org.es>
+ 2008-2013 Modestas Vainius <modestas@vainius.eu>
+ 2016-2017 Matteo Cypriani <mcy@lm7.fr>
+License: LGPL-2.1 or MPL-1.1
+Comment:
+ A license was not specified in the original copyright file. When it was
+ converted to DEP-5 format (September 2016), it was assumed that the packaging
+ files were released under the same double-license as the upstream source.

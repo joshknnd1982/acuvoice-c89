@@ -1,0 +1,3 @@
+Files: fuzz/gnutls_ext_raw_parse_fuzzer.c tests/keylog-func.c
+License: LGPLv2.1+
+Copyright: 2019 Red Hat, Inc.

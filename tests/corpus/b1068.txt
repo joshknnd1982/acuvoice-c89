@@ -1,0 +1,8 @@
+Files:
+ tools/build/src/tools/stage.jam
+Copyright:
+ 2003 David Abrahams
+ 2020 Dmitry Arkhipov
+ 2005-2006 Rene Rivera
+ 2002-2006 Vladimir Prus
+License: BSL-1.0

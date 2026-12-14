@@ -1,0 +1,7 @@
+Files:
+ libs/config/test/boost_no_auto_declarations.ipp
+ libs/config/test/boost_no_auto_multidecl.ipp
+Copyright:
+ 2009 Andrey Semashev
+ 2017 Dynatrace
+License: BSL-1.0

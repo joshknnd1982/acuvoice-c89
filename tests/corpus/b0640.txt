@@ -1,0 +1,5 @@
+Files: utils/common/codec-fwht.c
+ utils/common/codec-fwht.h
+Copyright: 2018, Cisco Systems, Inc. and/or its affiliates.
+ 2016, Tom aan de Wiel
+License: LGPL-2.1

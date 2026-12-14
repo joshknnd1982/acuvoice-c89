@@ -1,0 +1,7 @@
+Files:
+ libs/predef/include/boost/predef/architecture/arm.h
+Copyright:
+ 2014 Franz Detro
+ 2014 Microsoft Corporation
+ 2008-2019 Rene Rivera
+License: BSL-1.0

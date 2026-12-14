@@ -1,0 +1,5 @@
+Files:
+ libs/math/*octonion*
+Copyright:
+ Hubert Holin
+License: BSL-1.0

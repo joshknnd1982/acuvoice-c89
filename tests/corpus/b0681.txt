@@ -1,0 +1,6 @@
+Files: tests/auto/cmake/test_QFINDTESTDATA/tests/main.cpp
+       tests/auto/cmake/test_private_targets/main.cpp
+       tests/auto/other/qabstractitemmodelutils/dynamictreemodel.cpp
+       tests/auto/other/qabstractitemmodelutils/dynamictreemodel.h
+Copyright: 2009-2016 Stephen Kelly <steveire@gmail.com>
+License: GPL-3 with Qt-1.0 exception

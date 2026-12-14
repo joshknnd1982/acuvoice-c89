@@ -1,0 +1,14 @@
+Files: src/corelib/kernel/qmetaobject.cpp
+       src/corelib/kernel/qmetaobject.h
+       src/corelib/kernel/qmetaobject_p.h
+       src/corelib/kernel/qobject.h
+       src/corelib/kernel/qobject_p.h
+       src/corelib/kernel/qobjectdefs_impl.h
+       src/corelib/thread/qmutex_unix.cpp
+       src/corelib/thread/qreadwritelock_p.h
+       src/gui/image/qicon.cpp
+       src/widgets/widgets/qdockarealayout.cpp
+       src/widgets/widgets/qmainwindowlayout.cpp
+Copyright: 2013-2016 Olivier Goffart <ogoffart@woboq.com>
+           2016-2019 The Qt Company Ltd.
+License: LGPL-3 or GPL-2

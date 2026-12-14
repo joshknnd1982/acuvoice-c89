@@ -1,0 +1,1 @@
+* The file if_ppp.h is under the following CMU license:
