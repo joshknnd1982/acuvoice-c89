@@ -21,7 +21,7 @@ The add-on is built on Windows with `nvda\build_addon.bat` and both MinGW-w64 to
 
 ## Original files needed
 
-The original AcuVoice voice and dictionary files are needed to run the engine and to build the add-on. They are not in this repository; see `data/README.md`. The released add-on includes them.
+The original AcuVoice voice and dictionary files are needed to run the engine and to build the add-on. They are in `data/` (layout described in `data/README.md`).
 
 ## Documentation
 
