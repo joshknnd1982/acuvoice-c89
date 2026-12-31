@@ -134,3 +134,22 @@ translator/          disassembly -> C89 generator (python3 + GNU objdump)
 oracle/              native i386 Linux harness that runs the original DLL
 verify/              differential-testing scripts
 ```
+
+## Sona Linux and NixOS
+
+AcuVoice speaks on [Sona Linux](https://www.sonalinux.com) and NixOS (64-bit PCs) through Speech Dispatcher, so Linda, Orca and Fenrir can use it.
+
+1. From the release named "Sona Linux and NixOS" on the [releases page](https://github.com/joshknnd1982/acuvoice-c89/releases), download `acuvoice-speechd-1.0.0-x86_64-linux.nix-closure.xz` and `acuvoice-speechd-1.0.0-x86_64-linux.store-path.txt`.
+2. In a terminal, in the folder with both files:
+
+   ```sh
+   xz -dc acuvoice-speechd-1.0.0-x86_64-linux.nix-closure.xz | sudo nix-store --import
+   nix profile add $(cat acuvoice-speechd-1.0.0-x86_64-linux.store-path.txt)
+   acuvoice-voice-setup
+   ```
+
+3. Choose the voice in Sona Manager, Speech, or try it: `spd-say -o acuvoice hello`
+
+`acuvoice-voice-setup --remove` takes the voice out again.
+
+To build it yourself instead, in this folder: `nix-build -E 'with import <nixpkgs> { config.allowUnfree = true; }; callPackage ./package.nix { }'`
