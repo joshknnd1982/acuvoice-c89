@@ -19,33 +19,48 @@ env:
   NIXPKGS_REV: d4f25a3e562008648d45bcf2d70bcc7422cad84e
 
 jobs:
-  build:
+  # The package without its own long checks: how it sounds and how quickly.
+  # The computer does nothing else while the speed is measured.
+  listen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
       - uses: cachix/install-nix-action@v31
-        with:
-          extra_nix_config: |
-            sandbox = true
       - name: Build
         run: |
-          nix build -L --impure --out-link result --expr '
+          nix build -L --impure --out-link quick --expr '
             let pkgs = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/${{ env.NIXPKGS_REV }}.tar.gz") {
                   config.allowUnfree = true; };
-            in pkgs.callPackage ./package.nix { }'
-          find -L result -maxdepth 4 | head -60
+            in (pkgs.callPackage ./package.nix { }).overrideAttrs { doCheck = false; }'
+      - name: Measure how quickly it answers
+        run: python3 linux/test_latency.py ./quick/bin/sd_acuvoice
       - name: Hear it through a real Speech Dispatcher
+        if: success() || failure()
         run: |
           nix shell --impure --expr '
             let pkgs = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/${{ env.NIXPKGS_REV }}.tar.gz") { };
             in pkgs.symlinkJoin { name = "speech-tools"; paths = with pkgs; [ speechd pulseaudio python3 ]; }' \
-            --command env HEARD=$PWD/heard.wav sh linux/test_server.sh ./result acuvoice acuvoice
-      - name: Measure how quickly it answers
+            --command env HEARD=$PWD/heard.wav sh linux/test_server.sh ./quick acuvoice acuvoice
+      - name: Try out the pauses and the pitch tag (for now)
         if: success() || failure()
-        run: python3 linux/test_latency.py ./result/bin/sd_acuvoice
+        run: |
+          cat > /tmp/x.py <<'END'
+          import subprocess, wave
+          def secs(text, *o):
+              r = subprocess.run(["./quick/bin/sd_acuvoice", "--wav", "/tmp/x.wav", *[a for x in o for a in ("-o", x)], text], capture_output=True, text=True)
+              if r.returncode: return r.stderr[:60]
+              w = wave.open("/tmp/x.wav"); d = w.readframes(w.getnframes()); return w.getnframes() / w.getframerate(), hash(d) % 1000
+          for sign in ", ; : . ? ! - -- ... ( / newline".split():
+              t = "One two" + ("\n\n" if sign == "newline" else sign + " ") + "three four."
+              print(repr(t), {f"{n}={v}": secs(t, f"{n}={v}")[0] for n in ("Pause1", "Pause2", "Pause3", "Pause4") for v in (50, 1500)})
+          for v in (1, 50, 1000, 1500, 2000, 2500, 3000, 4000, 5000): print("Pause1", v, secs("One. Two. Three.", f"Pause1={v}"), "Pause3", secs("One, two; three.", f"Pause3={v}"))
+          for t in ("One two three.", "\\pit=60\\ One two three.", "\\pit=100\\ One two three.", "\\pit=120\\ One two three.", "\\pit=200\\ One two three.", "\\vol=20000\\ One two three.", "\\spd=250\\ One two three."):
+              print(t, secs(t, "EmbeddedTags=yes"))
+          END
+          python3 /tmp/x.py
       - name: Write down what was heard
-        continue-on-error: true
+        if: success() || failure()
         run: |
           python3 -m venv /tmp/asr && /tmp/asr/bin/pip -q install faster-whisper
           /tmp/asr/bin/python - <<'END'
@@ -57,6 +72,23 @@ jobs:
           segments, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(x)
           print("HEARD:", " ".join(s.text.strip() for s in segments))
           END
+
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            sandbox = true
+      - name: Build, with every check
+        run: |
+          nix build -L --impure --out-link result --expr '
+            let pkgs = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/${{ env.NIXPKGS_REV }}.tar.gz") {
+                  config.allowUnfree = true; };
+            in pkgs.callPackage ./package.nix { }'
+          find -L result -maxdepth 4 | head -60
       - name: Export the package and everything it needs
         run: |
           mkdir -p dist
