@@ -190,7 +190,8 @@ def settings_tests(m, module):
             who.send("AUDIO"); who.reply(); who.send("audio_output_method=server", "."); who.reply()
         who.set(rate=rate, pitch=0, volume=100, synthesis_voice="NULL", language="en-US", voice="male1",
                 cap_let_recogn="icon" if icon else "none")
-        text = text if icon else text.replace("&", "&amp;").replace("<", "&lt;")
+        # as Speech Dispatcher hands over a plain text
+        text = text if icon else "<speak>" + text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") + "</speak>"
         pcm = who.speak(text, "CHAR" if icon else "SPEAK")["pcm"].tobytes()
         if fresh:
             who.ask("QUIT")
@@ -246,8 +247,8 @@ def settings_tests(m, module):
         changed = [v for v, g in zip(values, got) if g != base]
         alive = all(len(g) > 2000 for g in got)
         check(f"setting {option}", alive and (len(changed) == len(values) or (first == "own" and changed)),
-              f"heard at {', '.join(changed) or 'none'} of {', '.join(values)}" + ("" if alive else
-              f"; samples {[len(g) // 2 for g in got]}"))
+              f"heard at {', '.join(changed) or 'none'} of {', '.join(values)}" + ("" if alive and changed else
+              f"; {len(base) // 2} samples before, then {[len(g) // 2 for g in got]}"))
     usual = ((RICH, False, 0), "")
     write("")
     check("settings put back", say(RICH) == same[usual])
