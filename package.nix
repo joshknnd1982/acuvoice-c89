@@ -50,11 +50,14 @@ stdenv.mkDerivation {
     for f in say voice-setup; do
       substitute linux/$f.sh $out/bin/acuvoice-$f \
         --subst-var-by shell ${stdenv.shell} --subst-var out \
-        --subst-var-by coreutils ${coreutils} --subst-var-by pipewire ${pipewire} \
+        --subst-var-by coreutils ${coreutils} \
         --subst-var-by module acuvoice --subst-var-by command acuvoice \
         --subst-var-by title "AcuVoice"
       chmod 755 $out/bin/acuvoice-$f
     done
+    mkdir -p $out/share/applications
+    substitute linux/voice-setup.desktop $out/share/applications/acuvoice-voice-setup.desktop \
+      --subst-var-by command acuvoice --subst-var-by title "AcuVoice"
     runHook postInstall
   '';
 

@@ -148,6 +148,8 @@ AcuVoice speaks on [Sona Linux](https://www.sonalinux.com) and NixOS (64-bit PCs
    acuvoice-voice-setup
    ```
 
+   Instead of the last command you can use the new menu entry, "Set up the AcuVoice voice".
+
 3. Choose the voice in Sona Manager, Speech, or try it: `spd-say -o acuvoice hello`
 
 `acuvoice-voice-setup --remove` takes the voice out again.
