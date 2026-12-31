@@ -6,10 +6,10 @@
 
 enum { O_PAUSE1, O_PAUSE2, O_PAUSE3, O_PAUSE4, O_RAW };
 SdmOption sdm_options[] = {              /* the names and values of acuvoice.ini */
-    SDM_NUMBER("Pause1", "the engine's PAUSE1, its longest pause", 1, 5000, 650),
-    SDM_NUMBER("Pause2", "the engine's PAUSE2", 1, 5000, 500),
-    SDM_NUMBER("Pause3", "the engine's PAUSE3", 1, 5000, 300),
-    SDM_NUMBER("Pause4", "the engine's PAUSE4, its shortest", 1, 5000, 7),
+    SDM_NUMBER("Pause1", "the pause at the end of a sentence, in milliseconds", 1, 2000, 650),
+    SDM_NUMBER("Pause2", "the pause at a colon, in milliseconds", 1, 2000, 500),
+    SDM_NUMBER("Pause3", "the pause at a comma or a semicolon, in milliseconds", 1, 2000, 300),
+    SDM_NUMBER("Pause4", "the engine's shortest pause, in milliseconds", 1, 2000, 7),
     SDM_YES_NO("EmbeddedTags", "whether SAPI tags in a text, such as \\pau=500\\, are obeyed", 0),
     SDM_END };
 #define OPT(o) (sdm_options[o].value)
@@ -30,7 +30,8 @@ const int sdm_charset = SDM_ASCII;
 const int sdm_max_chunk = 400;           /* the engine can stall on long text */
 const int sdm_gap_ms = 0;
 const int sdm_cut_at_marks = 0;
-const char *const sdm_names = "";
+const char *const sdm_names = "()[]{}\"*_~^|\\`";
+const int sdm_has_pitch = 0;
 
 const SdmVoice *sdm_voices(int *n)
 {

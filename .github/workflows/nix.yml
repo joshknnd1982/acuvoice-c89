@@ -42,23 +42,6 @@ jobs:
             let pkgs = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/${{ env.NIXPKGS_REV }}.tar.gz") { };
             in pkgs.symlinkJoin { name = "speech-tools"; paths = with pkgs; [ speechd pulseaudio python3 ]; }' \
             --command env HEARD=$PWD/heard.wav sh linux/test_server.sh ./quick acuvoice acuvoice
-      - name: Try out the pauses and the pitch tag (for now)
-        if: success() || failure()
-        run: |
-          cat > /tmp/x.py <<'END'
-          import subprocess, wave
-          def secs(text, *o):
-              r = subprocess.run(["./quick/bin/sd_acuvoice", "--wav", "/tmp/x.wav", *[a for x in o for a in ("-o", x)], text], capture_output=True, text=True)
-              if r.returncode: return r.stderr[:60]
-              w = wave.open("/tmp/x.wav"); d = w.readframes(w.getnframes()); return w.getnframes() / w.getframerate(), hash(d) % 1000
-          for sign in ", ; : . ? ! - -- ... ( / newline".split():
-              t = "One two" + ("\n\n" if sign == "newline" else sign + " ") + "three four."
-              print(repr(t), {f"{n}={v}": secs(t, f"{n}={v}")[0] for n in ("Pause1", "Pause2", "Pause3", "Pause4") for v in (50, 1500)})
-          for v in (1, 50, 1000, 1500, 2000, 2500, 3000, 4000, 5000): print("Pause1", v, secs("One. Two. Three.", f"Pause1={v}"), "Pause3", secs("One, two; three.", f"Pause3={v}"))
-          for t in ("One two three.", "\\pit=60\\ One two three.", "\\pit=100\\ One two three.", "\\pit=120\\ One two three.", "\\pit=200\\ One two three.", "\\vol=20000\\ One two three.", "\\spd=250\\ One two three."):
-              print(t, secs(t, "EmbeddedTags=yes"))
-          END
-          python3 /tmp/x.py
       - name: Write down what was heard
         if: success() || failure()
         run: |
