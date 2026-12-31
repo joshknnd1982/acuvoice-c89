@@ -6,8 +6,8 @@
 #   bin/sd_acuvoice               the Speech Dispatcher module (linux/)
 #   bin/acuvoice-say       says a text without Speech Dispatcher
 #   bin/acuvoice-voice-setup   adds the voice to your own Speech Dispatcher
-# A NixOS module can use passthru.speechdModules and the files under
-# libexec and etc instead.
+#   bin/acuvoice-settings  the engine's own settings
+# nixos-module.nix adds the voice for everybody on a computer.
 #
 # License: this repository gives no license for the engine, which was rebuilt
 # from a commercial program or carries data from one (README.md), so the
@@ -47,7 +47,7 @@ stdenv.mkDerivation {
     ln -s $out/bin/sd_acuvoice $out/libexec/speech-dispatcher-modules/sd_acuvoice
     install -Dm644 linux/acuvoice.conf $out/etc/speech-dispatcher/modules/acuvoice.conf
     cp -r data/Ulaw08Sb data/Dictfls $out/share/acuvoice/
-    for f in say voice-setup; do
+    for f in say settings voice-setup; do
       substitute linux/$f.sh $out/bin/acuvoice-$f \
         --subst-var-by shell ${stdenv.shell} --subst-var out \
         --subst-var-by coreutils ${coreutils} \
