@@ -30,4 +30,4 @@ The original AcuVoice voice and dictionary files are needed to run the engine an
 
 ## Rights
 
-AcuVoice and its voice data belong to their respective rights holders. This repository has no licence file.
+AcuVoice and its voice data belong to their respective rights holders. The code is under the [MIT License](https://github.com/joshknnd1982/acuvoice-c89/blob/main/LICENSE), which does not cover this data; [NOTICE](https://github.com/joshknnd1982/acuvoice-c89/blob/main/NOTICE) says more.
